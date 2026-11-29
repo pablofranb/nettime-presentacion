@@ -6,7 +6,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 
 ## Cambios respecto al Sprint 2
 
-- **Problem statement** al principio: «Ninguno de los taxistas que entrevistamos sabía cuánto gana limpio por hora», con la urgencia de la cotización por ingresos reales (desde 2023) y sus fuentes.
+- **Problem statement** al principio: «Ninguno de los taxistas que entrevistamos sabía cuánto gana limpio por hora». Fuente: entrevistas del equipo.
 
 ## Pendiente
 

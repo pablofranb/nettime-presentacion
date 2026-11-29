@@ -63,10 +63,6 @@ body.idle{cursor:none}
 .ps .eyebrow{color:var(--mint)}
 .ps h1{font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1.06;margin-top:26px;text-wrap:balance}
 .ps h1 em{font-style:normal;color:var(--mint)}
-.urg{position:absolute;left:140px;bottom:110px;width:1600px;color:#fff;opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .8s var(--ease)}
-.urg.show{opacity:1;transform:none}
-.urg p{font-size:40px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
-.urg p b{color:var(--mint)}
 .src{position:absolute;left:140px;bottom:52px;font-size:20px;color:rgba(255,255,255,.6);font-weight:500;letter-spacing:.01em}
 
 /* 1 · el problema */
@@ -249,8 +245,7 @@ body.idle{cursor:none}
       <p class="eyebrow">El problema</p>
       <h1>Ninguno de los taxistas que entrevistamos sabía <em>cuánto gana limpio por hora.</em></h1>
     </div>
-    <div class="urg" id="urg"><p>Y desde 2023, su cuota de autónomos depende <b>justo de ese neto.</b></p></div>
-    <p class="src">Fuentes: entrevistas del equipo a taxistas de Madrid (Sprint 3) · Declarando, sistema de cotización por ingresos reales</p>
+    <p class="src">Fuente: entrevistas del equipo a taxistas de Madrid (Sprint 3)</p>
   </section>
 
   <!-- 1 · EL PROBLEMA -->
@@ -416,10 +411,6 @@ function count(el, to, {anim=true, dur=900, dec=0, from, delay=0}={}){
   }, delay);
 }
 
-/* ---------- 0 · problem statement ---------- */
-const urg=document.getElementById('urg');
-function applyStatement(st){ urg.classList.toggle('show', st>=1); }
-
 /* ---------- 1 · quesito: la jornada de Pablo del vídeo (180 € en 11 h) ---------- */
 const COBRADO=180, HORAS=11;
 const R=270, C1=2*Math.PI*R, CX=330, CY=330, STAGE_CX=960, STAGE_CY=600;
@@ -557,7 +548,7 @@ function applySmart(st){
 /* ---------- motor de pasos ---------- */
 const SCENES=[
   {id:'s-cover', steps:1, brand:false, apply:null},
-  {id:'s-statement', steps:2, brand:false, apply:applyStatement},
+  {id:'s-statement', steps:1, brand:false, apply:null},
   {id:'s-problema', steps:6, brand:true, apply:applyProblema},
   {id:'s-comp', steps:5, brand:true, apply:applyComp},
   {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
