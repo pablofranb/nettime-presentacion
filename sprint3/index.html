@@ -56,10 +56,11 @@ body.idle{cursor:none}
 
 /* 0 · problem statement */
 #s-statement{background:var(--night)}
-#s-statement .photo{position:absolute;inset:0;background:url(img/problema.jpg) 70% center/cover no-repeat;filter:brightness(1.55) contrast(1.05) saturate(1.1);transform:scale(1.06);transition:transform 6s ease}
+#s-statement .photo{position:absolute;top:0;right:0;width:860px;height:1080px;background:url(img/problema.jpg) center 38%/cover no-repeat;transform:scale(1.04);transition:transform 6s ease}
 #s-statement.on .photo{transform:scale(1)}
-#s-statement .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,32,26,.96) 0%,rgba(16,32,26,.82) 38%,rgba(16,32,26,.2) 62%,rgba(16,32,26,0) 100%)}
-.ps{position:absolute;left:140px;top:250px;width:1080px;color:#fff}
+#s-statement .shade{position:absolute;top:0;right:0;width:860px;height:1080px;background:linear-gradient(90deg,var(--night) 0%,rgba(16,32,26,.55) 22%,rgba(16,32,26,0) 50%),linear-gradient(0deg,rgba(16,32,26,.55) 0%,rgba(16,32,26,0) 25%)}
+.credit{position:absolute;right:40px;bottom:30px;font-size:18px;color:rgba(255,255,255,.75);font-weight:500}
+.ps{position:absolute;left:140px;top:290px;width:1000px;color:#fff}
 .ps .eyebrow{color:var(--mint)}
 .ps h1{font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1.06;margin-top:26px;text-wrap:balance}
 .ps h1 em{font-style:normal;color:var(--mint)}
@@ -239,13 +240,14 @@ body.idle{cursor:none}
 
   <!-- 0 · PROBLEM STATEMENT -->
   <section class="scene" id="s-statement" data-bg="#10201A">
-    <div class="photo" role="img" aria-label="Taxista revisando un ticket de gastos dentro de su coche"></div>
+    <div class="photo" role="img" aria-label="Taxi de Madrid visto desde arriba en un cruce"></div>
     <div class="shade"></div>
     <div class="ps">
       <p class="eyebrow">El problema</p>
       <h1>Ninguno de los taxistas que entrevistamos sabía <em>cuánto gana limpio por hora.</em></h1>
     </div>
     <p class="src">Fuente: entrevistas del equipo a taxistas de Madrid (Sprint 3)</p>
+    <p class="credit">Foto: Jack White / Unsplash</p>
   </section>
 
   <!-- 1 · EL PROBLEMA -->
