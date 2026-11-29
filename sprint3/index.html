@@ -210,17 +210,12 @@ body.idle{cursor:none}
 #vid .vmiss code{background:rgba(255,255,255,.12);padding:4px 12px;border-radius:8px}
 
 /* 4a2 · lo aprendido */
-.lrows{position:absolute;top:278px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px}
-.lrow{display:grid;grid-template-columns:720px 70px 720px;align-items:center;opacity:0;transform:translateY(36px);transition:opacity .5s ease,transform .7s var(--ease)}
-.lrow.show{opacity:1;transform:none}
-.lcard{background:#fff;border:1.5px solid #ECE9E2;border-radius:30px;padding:22px 34px;box-shadow:0 26px 60px -40px rgba(20,32,26,.4)}
-.lcard .k{font-size:16px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.lcard .t{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-top:8px}
-.lcard .s{font-size:22px;color:var(--muted);font-weight:500;margin-top:8px}
-.lcard.do{background:#DDF4E6;border-color:#DDF4E6}
-.lcard.do .k{color:var(--deep)}
-.larr{display:grid;place-items:center;color:var(--green)}
-.lcommit{position:absolute;left:50%;top:826px;transform:translate(-50%,30px);background:var(--night);color:#fff;border-radius:999px;padding:24px 48px;display:flex;align-items:center;gap:22px;font-size:32px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;opacity:0;transition:opacity .5s ease,transform .7s var(--ease);box-shadow:0 30px 60px -30px rgba(16,32,26,.6)}
+.lwrap{position:absolute;top:250px;left:220px;right:220px;text-align:center;color:#fff}
+.lwrap .eyebrow{color:var(--mint)}
+.lq{font-size:84px;font-weight:700;letter-spacing:-.035em;line-height:1.08;margin-top:34px}
+.la{font-size:84px;font-weight:700;letter-spacing:-.035em;line-height:1.1;margin-top:30px;color:var(--mint);opacity:0;transform:translateY(30px);transition:opacity .5s ease,transform .7s var(--ease)}
+.la.show{opacity:1;transform:none}
+.lcommit{position:absolute;left:50%;top:860px;transform:translate(-50%,30px);background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:18px 40px 18px 20px;display:flex;align-items:center;gap:22px;font-size:30px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .5s ease,transform .7s var(--ease)}
 .lcommit b{color:var(--mint)}
 .lcommit .tag{font-size:16px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:var(--mint);color:var(--night);border-radius:999px;padding:8px 16px}
 .lcommit.show{opacity:1;transform:translate(-50%,0)}
@@ -465,15 +460,13 @@ body.idle{cursor:none}
   </section>
 
   <!-- 4a2 · LO APRENDIDO -->
-  <section class="scene" id="s-learn" data-bg="#F3F1EC">
-    <div class="glow"></div>
-    <div class="head-fixed"><p class="eyebrow">Cierre</p><h1>Lo que hemos aprendido</h1></div>
-    <div class="lrows">
-      <div class="lrow"><div class="lcard"><div class="k">Nos dijeron</div><div class="t">Los veteranos creen saber lo que ganan</div><div class="s">«Esa cuenta no la hago»</div></div><div class="larr"><i data-icon="arrow" data-size="44" data-sw="2.6"></i></div><div class="lcard do"><div class="k">Por eso</div><div class="t">NetTime es para los que empiezan</div><div class="s">El veterano lo ve útil para los nuevos (14:45)</div></div></div>
-      <div class="lrow"><div class="lcard"><div class="k">En la prueba</div><div class="t">Apuntar le costó: unos 2,5 min</div><div class="s">Y dudó con el IVA</div></div><div class="larr"><i data-icon="arrow" data-size="44" data-sw="2.6"></i></div><div class="lcard do"><div class="k">Ya lo hemos hecho</div><div class="t">Gastos de un toque y el IVA se separa solo</div><div class="s">En este Sprint 3</div></div></div>
-      <div class="lrow"><div class="lcard"><div class="k">Nos pidieron</div><div class="t">Registrar la jornada de sus asalariados</div><div class="s">«Estaría muy bien»</div></div><div class="larr"><i data-icon="arrow" data-size="44" data-sw="2.6"></i></div><div class="lcard do"><div class="k">Lo haremos</div><div class="t">La versión para jefes</div><div class="s">En el Sprint 4</div></div></div>
+  <section class="scene grid" id="s-learn" data-bg="#10201A">
+    <div class="lwrap">
+      <p class="eyebrow">Lo que hemos aprendido</p>
+      <h1 class="lq">Un taxista nos pidió llevar también la jornada de sus asalariados</h1>
+      <p class="la" id="la">En el Sprint 4 lo tendremos.</p>
     </div>
-    <div class="lcommit" id="lcommit"><span class="tag">Para el examen</span><span>Versión para jefes y <b>menos de 1 minuto</b> por jornada, probado con taxistas</span></div>
+    <div class="lcommit" id="lcommit"><span class="tag">Para el examen</span><span>Versión para jefes y <b>menos de 1 minuto</b> por jornada</span></div>
   </section>
 
   <!-- 4b · PRÓXIMOS PASOS -->
@@ -699,8 +692,8 @@ function applyComp(st){ cnets.forEach(c=>c.classList.toggle('show', st>=1)); cen
 
 /* ---------- 4b · próximos pasos ---------- */
 const ncards=[...document.querySelectorAll('#nrow .ncard')];
-const lrows=[...document.querySelectorAll('#s-learn .lrow')], lcommit=document.getElementById('lcommit');
-function applyLearn(st){ lrows.forEach((r,k)=>r.classList.toggle('show', st>=k)); lcommit.classList.toggle('show', st>=3); }
+const lans=document.getElementById('la'), lcommit=document.getElementById('lcommit');
+function applyLearn(st){ lans.classList.toggle('show', st>=1); lcommit.classList.toggle('show', st>=2); }
 function applyNext(st){ ncards.forEach((c,k)=>c.classList.toggle('show', st>=k)); }
 
 /* ---------- 4 · objetivo SMART ---------- */
@@ -719,7 +712,7 @@ const SCENES=[
   {id:'s-comp', steps:2, brand:true, apply:applyComp},
   {id:'s-demo', steps:1, brand:false, apply:null},
   {id:'s-valid', steps:1, brand:true, apply:applyValid},
-  {id:'s-learn', steps:4, brand:true, apply:applyLearn},
+  {id:'s-learn', steps:3, brand:false, apply:applyLearn},
   {id:'s-next', steps:4, brand:true, apply:applyNext},
   {id:'s-close', steps:1, brand:false, apply:null},
   {id:'s-annex', steps:1, brand:true, apply:null},
