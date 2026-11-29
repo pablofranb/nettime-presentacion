@@ -7,6 +7,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 ## Cambios respecto al Sprint 2
 
 - **Problem statement** al principio: «Ninguno de los taxistas que entrevistamos sabía cuánto gana limpio por hora». Fuente: entrevistas del equipo. Foto: [Jack White en Unsplash](https://unsplash.com/es/fotos/un-coche-blanco-circulando-por-una-calle-junto-a-una-motocicleta-Y9F2xAn1dxM) (Licencia Unsplash).
+- **Usuario y comprador:** Carlos (31, taxista desde hace 1 año, usuario principal) y Manolo (58, 30 años de taxista). Ambos usan y pagan NetTime. Son personas construidas a partir de las entrevistas.
 
 ## Pendiente
 

@@ -95,6 +95,26 @@ body.idle{cursor:none}
 .question .vs .a{background:#ECEAE4;color:var(--muted);text-decoration:line-through;text-decoration-thickness:3px}
 .question .vs .b{background:#DDF4E6;color:var(--deep)}
 
+/* 1b · persona */
+.pers{position:absolute;top:300px;left:0;right:0;display:flex;justify-content:center;gap:40px}
+.pcard{width:800px;background:#fff;border:1.5px solid #ECE9E2;border-radius:34px;padding:44px 46px 42px;box-shadow:0 30px 70px -40px rgba(20,32,26,.4);display:flex;flex-direction:column;gap:26px}
+.pcard.main{border:2px solid var(--mint);box-shadow:0 0 0 6px rgba(126,224,168,.14),0 30px 70px -36px rgba(31,157,107,.5)}
+.pcard.sec{opacity:0;transform:translateX(60px)}
+.pcard.sec.show{opacity:1;transform:none}
+.ptop{display:flex;align-items:center;gap:30px}
+.ptop svg{width:170px;height:170px;flex:none}
+.ptag{display:inline-block;font-size:18px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);background:#DDF4E6;padding:6px 14px;border-radius:999px}
+.pcard.sec .ptag{color:#5F6461;background:#ECEAE4}
+.pname{font-size:56px;font-weight:700;letter-spacing:-.025em;line-height:1;margin-top:14px}
+.pname span{color:var(--muted);font-weight:500}
+.prole{font-size:25px;color:var(--muted);font-weight:500;margin-top:10px}
+.pquote{font-size:36px;font-weight:600;letter-spacing:-.015em;line-height:1.28;position:relative;padding-left:34px;text-wrap:balance}
+.pquote::before{content:"«";position:absolute;left:0;top:-4px;color:var(--green);font-size:48px;line-height:1}
+.pfoot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:600;padding:9px 18px;border-radius:999px;background:#DDF4E6;color:var(--deep)}
+.pwhy{font-size:22px;color:var(--muted);line-height:1.4;border-top:1.5px solid #ECE9E2;padding-top:20px}
+.pwhy b{color:var(--ink);font-weight:600}
+
 /* 2 · lo que ya existe: una pregunta y cuatro respuestas */
 .head{position:absolute;top:64px;left:0;right:0;text-align:center;transform-origin:50% 0}
 #compHead.big{transform:translateY(250px) scale(1.45)}
@@ -270,7 +290,44 @@ body.idle{cursor:none}
     </div>
   </section>
 
-  <!-- 2 · LO QUE YA EXISTE -->
+  <!-- 1b · PERSONA -->
+  <section class="scene" id="s-persona" data-bg="#F3F1EC">
+    <div class="head-fixed">
+      <p class="eyebrow">Quién lo sufre</p>
+      <h1>Usuario y comprador</h1>
+    </div>
+    <div class="pers">
+      <div class="pcard main t">
+        <div class="ptop">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Ilustración de Carlos"><defs><clipPath id="avC"><circle cx="100" cy="100" r="100"/></clipPath></defs><circle cx="100" cy="100" r="100" fill="#DDF4E6"/><g clip-path="url(#avC)"><path d="M28 200C28 152 60 136 100 136s72 16 72 64z" fill="#2F6FDB"/><path d="M84 136l16 22 16-22z" fill="#fff"/><rect x="86" y="112" width="28" height="30" rx="12" fill="#D9A47E"/><circle cx="62" cy="92" r="9" fill="#E8B892"/><circle cx="138" cy="92" r="9" fill="#E8B892"/><ellipse cx="100" cy="88" rx="38" ry="44" fill="#E8B892"/><path d="M61 84C58 50 80 36 103 36c25 0 41 15 37 48-6-17-19-25-39-25-17 0-31 8-40 25z" fill="#2B2118"/><path d="M80 80h13M107 80h13" stroke="#2B2118" stroke-width="3.5" stroke-linecap="round"/><circle cx="87" cy="92" r="3.6" fill="#2B2118"/><circle cx="113" cy="92" r="3.6" fill="#2B2118"/><path d="M89 113q11 6 22 0" stroke="#8A4B32" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></svg>
+          <div>
+            <span class="ptag">Usuario principal</span>
+            <div class="pname">Carlos <span>· 31</span></div>
+            <div class="prole">Taxista desde hace 1 año · licencia propia</div>
+          </div>
+        </div>
+        <p class="pquote">Trabajo 10 horas y no sé si me ha compensado.»</p>
+        <div class="pfoot"><span class="pill">✓ Usa NetTime</span><span class="pill">✓ Paga NetTime</span></div>
+        <p class="pwhy"><b>Le convence:</b> saber su neto real por hora y en qué horas y días gana más.</p>
+      </div>
+      <div class="pcard sec t" id="pManolo">
+        <div class="ptop">
+          <svg viewBox="0 0 200 200" role="img" aria-label="Ilustración de Manolo"><defs><clipPath id="avM"><circle cx="100" cy="100" r="100"/></clipPath></defs><circle cx="100" cy="100" r="100" fill="#ECE6FB"/><g clip-path="url(#avM)"><path d="M28 200C28 152 60 136 100 136s72 16 72 64z" fill="#6C716E"/><path d="M84 136l16 22 16-22z" fill="#F3F1EC"/><rect x="86" y="112" width="28" height="30" rx="12" fill="#C98F69"/><circle cx="62" cy="92" r="9" fill="#DDA77F"/><circle cx="138" cy="92" r="9" fill="#DDA77F"/><ellipse cx="100" cy="88" rx="38" ry="44" fill="#DDA77F"/><path d="M62 92c-4-22 0-36 10-42-2 14 0 28-4 42zM138 92c4-22 0-36-10-42 2 14 0 28 4 42z" fill="#C9C6BF"/><path d="M78 79h14M108 79h14" stroke="#9C9890" stroke-width="3.5" stroke-linecap="round"/><circle cx="86" cy="91" r="9" fill="none" stroke="#4A4F4C" stroke-width="2.5"/><circle cx="114" cy="91" r="9" fill="none" stroke="#4A4F4C" stroke-width="2.5"/><path d="M95 91h10" stroke="#4A4F4C" stroke-width="2.5"/><circle cx="86" cy="91" r="3" fill="#2B2118"/><circle cx="114" cy="91" r="3" fill="#2B2118"/><path d="M84 108q16-9 32 0q-16 6-32 0z" fill="#C9C6BF"/><path d="M90 118q10 4 20 0" stroke="#8A4B32" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg>
+          <div>
+            <span class="ptag">También le sirve</span>
+            <div class="pname">Manolo <span>· 58</span></div>
+            <div class="prole">30 años de taxista · bolígrafo y papel</div>
+          </div>
+        </div>
+        <p class="pquote">Lo llevo en la cabeza y en papel, pero nunca sé el número exacto.»</p>
+        <div class="pfoot"><span class="pill">✓ Usa NetTime</span><span class="pill">✓ Paga NetTime</span></div>
+        <p class="pwhy"><b>Le convence:</b> que sea más rápido que su libreta y no se le escape ningún gasto.</p>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- 2 · LO QUE YA EXISTE -->
   <section class="scene" id="s-comp" data-bg="#FBFAF7">
     <div class="head t" id="compHead">
       <p class="eyebrow">Lo que ya existe</p>
@@ -476,6 +533,10 @@ function applyProblema(st,anim){
   question.classList.toggle('show', st===5);
 }
 
+/* ---------- 1b · persona ---------- */
+const pManolo=document.getElementById('pManolo');
+function applyPersona(st){ pManolo.classList.toggle('show', st>=1); }
+
 /* ---------- 2 · la pregunta ---------- */
 const ANSWERS=[
   {who:'Libreta o Excel', icon:'notebook-pen', txt:'180 € ÷ 11 h = 16,36 €/h',      v:'Eso es lo facturado'},
@@ -552,6 +613,7 @@ const SCENES=[
   {id:'s-cover', steps:1, brand:false, apply:null},
   {id:'s-statement', steps:1, brand:false, apply:null},
   {id:'s-problema', steps:6, brand:true, apply:applyProblema},
+  {id:'s-persona', steps:2, brand:true, apply:applyPersona},
   {id:'s-comp', steps:5, brand:true, apply:applyComp},
   {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
   {id:'s-smart', steps:6, brand:true, apply:applySmart},
