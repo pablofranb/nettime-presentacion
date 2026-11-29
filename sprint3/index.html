@@ -229,11 +229,11 @@ body.idle{cursor:none}
 .vbub.show{opacity:1;transform:none}
 .vbub:nth-child(2){transition-delay:.12s}.vbub:nth-child(3){transition-delay:.24s}
 .vbub::after{content:"";position:absolute;left:60px;bottom:-22px;border:22px solid transparent;border-top-color:#fff;border-bottom:0}
-.vbub p{font-size:46px;font-weight:700;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
+.vbub p{font-size:40px;font-weight:700;letter-spacing:-.025em;line-height:1.1;text-wrap:balance}
 .vbub p em{font-style:normal;color:var(--green)}
 .vbub span{font-size:21px;font-weight:500;color:var(--muted);line-height:1.3}
-.vaud{position:absolute;top:610px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px;opacity:0;transform:translateY(30px)}
-.vaud.show{opacity:1;transform:none}
+.vaud{position:absolute;top:620px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:18px;opacity:0;transform:translateY(30px)}
+.vaud.show{opacity:1;transform:none;transition-delay:.35s}
 .vnote{display:flex;align-items:center;gap:20px;background:#DDF4E6;border-radius:999px;padding:14px 30px 14px 14px;width:760px}
 .vplay{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
 .vwave{flex:1;height:52px}
@@ -448,7 +448,7 @@ body.idle{cursor:none}
       <h1>Lo que dijeron los taxistas</h1>
     </div>
     <div class="vq3" id="v1">
-      <div class="vbub t"><p>«<em>Estaría muy bien</em>… si tuviera un conductor»</p><span>Sobre poder registrar a sus conductores asalariados</span></div>
+      <div class="vbub t"><p>«<em>Estaría muy bien</em>… registrarle cuando entra a trabajar y cuando sale»</p><span>Sobre la jornada de un conductor asalariado</span></div>
       <div class="vbub t"><p>«Yo lo veo <em>fácil</em>»</p><span>Al apuntar un ingreso en la demo</span></div>
       <div class="vbub t"><p>«Cada vez que hago un servicio <em>lo apunto</em>»</p><span>Hoy lo hace a mano, carrera a carrera</span></div>
     </div>
@@ -700,7 +700,7 @@ function applyAyuda(st,anim){
 
 /* ---------- 4a · validación ---------- */
 const vbubs=[...document.querySelectorAll('#v1 .vbub')], v2=document.getElementById('v2'), vchg=document.getElementById('vchg');
-function applyValid(st){ vbubs.forEach(b=>b.classList.toggle('show', st>=0)); v2.classList.toggle('show', st>=1); vchg.classList.toggle('show', st>=2); }
+function applyValid(st){ vbubs.forEach(b=>b.classList.toggle('show', st>=0)); v2.classList.toggle('show', st>=0); vchg.classList.toggle('show', st>=1); }
 
 /* ---------- 4 · objetivo SMART ---------- */
 const tiles=[...document.querySelectorAll('#tiles .tile')];
@@ -717,7 +717,7 @@ const SCENES=[
   {id:'s-journey', steps:3, brand:true, apply:applyJourney},
   {id:'s-comp', steps:5, brand:true, apply:applyComp},
   {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
-  {id:'s-valid', steps:3, brand:true, apply:applyValid},
+  {id:'s-valid', steps:2, brand:true, apply:applyValid},
   {id:'s-smart', steps:6, brand:true, apply:applySmart},
   {id:'s-close', steps:1, brand:false, apply:null}
 ];
