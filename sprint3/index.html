@@ -190,6 +190,11 @@ body.idle{cursor:none}
 .tile .x b{display:block;font-size:34px;font-weight:700;color:var(--green);line-height:1.2}
 .tile.cur .x b{color:var(--mint)}
 
+/* anexo */
+.annex{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center}
+.annex h1{font-size:140px;font-weight:700;letter-spacing:-.04em;line-height:1}
+.annex p{font-size:34px;color:var(--muted);font-weight:500}
+
 /* cierre */
 #s-close .center-logo{top:150px;color:#fff;gap:30px}
 #s-close .tagline{color:var(--mint)}
@@ -341,10 +346,16 @@ body.idle{cursor:none}
   </section>
 
   
-<!-- 4 · OBJETIVO SMART -->
+<!-- ANEXO -->
+  <section class="scene" id="s-annex" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="annex"><p class="eyebrow">Anexo</p><h1>Para preguntas</h1><p>Material de apoyo</p></div>
+  </section>
+
+  <!-- 4 · OBJETIVO SMART -->
   <section class="scene" id="s-smart" data-bg="#F3F1EC">
     <div class="glow"></div>
-    <p class="eyebrow top-eyebrow">Nuestro objetivo</p>
+    <p class="eyebrow top-eyebrow">Anexo · Nuestro objetivo</p>
     <h2 class="smart-title" id="smartTitle">Objetivo SMART</h2>
     <div class="tiles" id="tiles">
       <div class="tile"><div class="L">S</div><div class="n">Specific</div><div class="x">Autónomos sin asalariados de Madrid conocen y optimizan su neto por hora</div></div>
@@ -536,8 +547,9 @@ const SCENES=[
   {id:'s-journey', steps:3, brand:true, apply:applyJourney},
   {id:'s-valid', steps:1, brand:true, apply:applyValid},
   {id:'s-next', steps:3, brand:true, apply:applyNext},
-  {id:'s-smart', steps:6, brand:true, apply:applySmart},
-  {id:'s-close', steps:1, brand:false, apply:null}
+  {id:'s-close', steps:1, brand:false, apply:null},
+  {id:'s-annex', steps:1, brand:true, apply:null},
+  {id:'s-smart', steps:1, brand:true, apply:()=>applySmart(6)}
 ];
 const FLAT=[]; SCENES.forEach((s,si)=>{for(let k=0;k<s.steps;k++) FLAT.push([si,k]);});
 const brand=document.getElementById('brand'), progress=document.getElementById('progress'), countEl=document.getElementById('count');
