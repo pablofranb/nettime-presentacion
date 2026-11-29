@@ -111,6 +111,10 @@ body.idle{cursor:none}
 .prole{font-size:25px;color:var(--muted);font-weight:500;margin-top:10px}
 .pquote{font-size:36px;font-weight:600;letter-spacing:-.015em;line-height:1.28;position:relative;padding-left:34px;text-wrap:balance}
 .pquote::before{content:"«";position:absolute;left:0;top:-4px;color:var(--green);font-size:48px;line-height:1}
+.pdesc{font-size:30px;font-weight:500;line-height:1.35;color:#2E3833;text-wrap:balance}
+.pint{display:flex;flex-direction:column;gap:6px;background:#F3F1EC;border-radius:20px;padding:18px 22px;font-size:28px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.pint span{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.pcard.sec .pint span{color:var(--purple)}
 .pfoot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:22px;font-weight:600;padding:9px 18px;border-radius:999px;background:#DDF4E6;color:var(--deep)}
 .pwhy{font-size:22px;color:var(--muted);line-height:1.4;border-top:1.5px solid #ECE9E2;padding-top:20px}
@@ -359,12 +363,12 @@ body.idle{cursor:none}
           <div>
             <span class="ptag">Usuario principal</span>
             <div class="pname">Carlos <span>· 31</span></div>
-            <div class="prole">Taxista desde hace 1 año · licencia propia</div>
+            <div class="prole">Nuevo · licencia propia desde hace 1 año</div>
           </div>
         </div>
-        <p class="pquote">Trabajo 10 horas y no sé si me ha compensado.»</p>
+        <p class="pdesc">Aún no tiene la experiencia de un veterano: no sabe qué días y horas le compensan.</p>
         <div class="pfoot"><span class="pill">✓ Usa NetTime</span><span class="pill">✓ Paga NetTime</span></div>
-        <p class="pwhy"><b>Le convence:</b> saber su neto real por hora y en qué horas y días gana más.</p>
+        <p class="pint"><span>Le interesa</span>Saber su neto por hora y cuándo trabajar</p>
       </div>
       <div class="pcard sec t" id="pManolo">
         <div class="ptop">
@@ -372,12 +376,12 @@ body.idle{cursor:none}
           <div>
             <span class="ptag">También le sirve</span>
             <div class="pname">Manolo <span>· 58</span></div>
-            <div class="prole">30 años de taxista · bolígrafo y papel</div>
+            <div class="prole">Veterano · 30 años de taxista</div>
           </div>
         </div>
-        <p class="pquote">Lo llevo en la cabeza y en papel, pero nunca sé el número exacto.»</p>
+        <p class="pdesc">Se sabe el oficio, pero lo lleva todo en papel y calcula a ojo.</p>
         <div class="pfoot"><span class="pill">✓ Usa NetTime</span><span class="pill">✓ Paga NetTime</span></div>
-        <p class="pwhy"><b>Le convence:</b> que sea más rápido que su libreta y no se le escape ningún gasto.</p>
+        <p class="pint"><span>Le interesa</span>Dejar la libreta y no olvidar ningún gasto</p>
       </div>
     </div>
     <p class="src-l">Personas basadas en las entrevistas del equipo a taxistas de Madrid (Sprint 3)</p>
