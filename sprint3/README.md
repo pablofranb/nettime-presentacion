@@ -9,7 +9,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Problem statement** al principio: «Ninguno de los taxistas que entrevistamos sabía cuánto gana limpio por hora». Fuente: entrevistas del equipo. Foto: [Jack White en Unsplash](https://unsplash.com/es/fotos/un-coche-blanco-circulando-por-una-calle-junto-a-una-motocicleta-Y9F2xAn1dxM) (Licencia Unsplash).
 - **Usuario y comprador:** Carlos (31, taxista desde hace 1 año, usuario principal) y Manolo (58, 30 años de taxista). Ambos usan y pagan NetTime. Son personas construidas a partir de las entrevistas.
 - **Customer journey:** una fila por persona con sus tres momentos (durante el turno, al acabar, a fin de mes) y al final el puente a la solución.
-- **Validación:** citas literales de las dos entrevistas (20 y 29 de noviembre) y lo que cambiamos gracias a ellas: la carrera se asocia sola a la jornada (hecho) y aviso de gastos fijos (Sprint 4).
+- **Validación:** una cita literal de cada entrevista (20 y 29 de noviembre) en bocadillos, con la nota de voz de la grabación, y lo que cambiamos: jornada automática (hecho) y aviso de gastos fijos (Sprint 4).
 
 ## Pendiente
 

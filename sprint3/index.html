@@ -223,28 +223,28 @@ body.idle{cursor:none}
 .legend{margin-top:auto;font-size:19px;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:10px}
 .legend i{width:16px;height:16px;border-radius:5px;background:#3DD68C;flex:none}
 
-/* 4a · validación */
-.vrow{position:absolute;top:290px;left:0;right:0;display:flex;justify-content:center;gap:40px}
-.vcard{width:800px;background:#fff;border:1.5px solid #ECE9E2;border-radius:32px;padding:38px 44px 36px;box-shadow:0 30px 70px -40px rgba(20,32,26,.4);display:flex;flex-direction:column;gap:22px;opacity:0;transform:translateY(40px)}
-.vcard.show{opacity:1;transform:none}
-.vhead{display:flex;align-items:center;gap:18px}
-.vic{width:64px;height:64px;border-radius:20px;background:#DDF4E6;color:var(--deep);display:grid;place-items:center;flex:none}
-.vn{font-size:18px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.vwho{font-size:30px;font-weight:700;letter-spacing:-.015em;margin-top:2px}
-.vq{border-top:1.5px solid #F0EEE8;padding-top:18px}
-.vq p{font-size:36px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
-.vq p::before{content:"«";color:var(--green)}
-.vq p::after{content:"»";color:var(--green)}
-.vq span{display:block;font-size:20px;color:var(--muted);font-weight:500;margin-top:6px}
-.vchg{position:absolute;top:760px;left:0;right:0;display:flex;justify-content:center;align-items:stretch;gap:24px;opacity:0;transform:translateY(30px)}
+/* 4a · validación (visual) */
+.vcols{position:absolute;top:290px;left:0;right:0;display:flex;justify-content:center;gap:90px}
+.vcol{width:720px;display:flex;flex-direction:column;gap:26px;opacity:0;transform:translateY(40px)}
+.vcol.show{opacity:1;transform:none}
+.vnote{display:flex;align-items:center;gap:20px;background:#DDF4E6;border-radius:28px 28px 28px 8px;padding:20px 28px;width:560px}
+.vplay{width:64px;height:64px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+.vwave{flex:1;height:56px}
+.vdur{font-size:22px;font-weight:700;color:var(--deep);font-variant-numeric:tabular-nums}
+.vbub{position:relative;background:#fff;border-radius:40px;padding:40px 48px;box-shadow:0 30px 70px -36px rgba(20,32,26,.45);font-size:64px;font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.vbub::after{content:"";position:absolute;left:70px;bottom:-26px;border:26px solid transparent;border-top-color:#fff;border-bottom:0}
+.vbub em{font-style:normal;color:var(--green)}
+.vwho{display:flex;align-items:center;gap:14px;margin:14px 0 0 40px;font-size:24px;font-weight:600;color:var(--muted)}
+.vwho .vt{width:48px;height:48px;border-radius:14px;background:#fff;border:1.5px solid #E7E3DA;display:grid;place-items:center;color:var(--ink)}
+.vchg{position:absolute;top:770px;left:0;right:0;display:flex;justify-content:center;gap:40px;opacity:0;transform:translateY(30px)}
 .vchg.show{opacity:1;transform:none}
-.vlab{align-self:center;font-size:20px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--deep);width:200px;line-height:1.35}
-.vc{width:640px;display:flex;align-items:center;gap:20px;background:#fff;border:1.5px solid #ECE9E2;border-radius:26px;padding:22px 28px}
-.vc .bad{font-size:22px;color:var(--muted);font-weight:500}
-.vc .good{font-size:27px;font-weight:700;letter-spacing:-.01em;margin-top:4px}
-.vst{flex:none;font-size:18px;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
-.vst.ok{background:#DDF4E6;color:var(--deep)}
-.vst.next{background:#ECE6FB;color:var(--purple)}
+.vc{display:flex;align-items:center;gap:18px;background:#fff;border:1.5px solid #ECE9E2;border-radius:999px;padding:14px 30px 14px 14px;font-size:28px;font-weight:700;letter-spacing:-.01em}
+.vc .ci{width:60px;height:60px;border-radius:50%;display:grid;place-items:center;flex:none}
+.vc.ok .ci{background:var(--mint);color:var(--night)}
+.vc.next .ci{background:#ECE6FB;color:var(--purple)}
+.vc small{font-size:20px;font-weight:700;margin-left:6px;padding:6px 12px;border-radius:999px}
+.vc.ok small{background:#DDF4E6;color:var(--deep)}
+.vc.next small{background:#ECE6FB;color:var(--purple)}
 
 /* 4 · objetivo SMART */
 .smart-title{position:absolute;top:150px;left:0;right:0;text-align:center;font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1;transition:opacity .5s ease,transform .7s var(--ease)}
@@ -443,28 +443,26 @@ body.idle{cursor:none}
       <p class="eyebrow">La prueba</p>
       <h1>Lo que dijeron los taxistas</h1>
     </div>
-    <div class="vrow">
-      <div class="vcard t" id="v1">
-        <div class="vhead"><div class="vic"><i data-icon="mic" data-size="32" data-sw="2"></i></div><div><div class="vn">Entrevista 1 · 20 nov</div><div class="vwho">Taxista, 35 años de experiencia</div></div></div>
-        <div class="vq"><p>Esa cuenta no la hago</p><span>Sobre cuánto gana limpio por hora</span></div>
-        <div class="vq"><p>Yo lo veo fácil</p><span>Al probar la demo de NetTime</span></div>
+    <div class="vcols">
+      <div class="vcol t" id="v1">
+        <div class="vnote"><div class="vplay"><i data-icon="play" data-size="30" data-sw="2.4"></i></div><svg class="vwave" viewBox="0 0 399 56" preserveAspectRatio="none" fill="#1F9D6B" aria-hidden="true"><rect x="0.0" y="14.4" width="6" height="27.2" rx="3"/><rect x="10.5" y="6.9" width="6" height="42.3" rx="3"/><rect x="21.0" y="21.1" width="6" height="13.9" rx="3"/><rect x="31.5" y="8.5" width="6" height="38.9" rx="3"/><rect x="42.0" y="16.7" width="6" height="22.6" rx="3"/><rect x="52.5" y="16.7" width="6" height="22.6" rx="3"/><rect x="63.0" y="2.7" width="6" height="50.7" rx="3"/><rect x="73.5" y="14.0" width="6" height="28.0" rx="3"/><rect x="84.0" y="15.3" width="6" height="25.4" rx="3"/><rect x="94.5" y="10.3" width="6" height="35.5" rx="3"/><rect x="105.0" y="7.7" width="6" height="40.6" rx="3"/><rect x="115.5" y="15.2" width="6" height="25.6" rx="3"/><rect x="126.0" y="11.2" width="6" height="33.6" rx="3"/><rect x="136.5" y="21.3" width="6" height="13.3" rx="3"/><rect x="147.0" y="17.4" width="6" height="21.2" rx="3"/><rect x="157.5" y="17.8" width="6" height="20.3" rx="3"/><rect x="168.0" y="23.7" width="6" height="8.7" rx="3"/><rect x="178.5" y="24.0" width="6" height="8.0" rx="3"/><rect x="189.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="199.5" y="16.6" width="6" height="22.9" rx="3"/><rect x="210.0" y="16.1" width="6" height="23.8" rx="3"/><rect x="220.5" y="17.1" width="6" height="21.8" rx="3"/><rect x="231.0" y="14.6" width="6" height="26.9" rx="3"/><rect x="241.5" y="23.7" width="6" height="8.6" rx="3"/><rect x="252.0" y="15.5" width="6" height="25.0" rx="3"/><rect x="262.5" y="13.5" width="6" height="29.1" rx="3"/><rect x="273.0" y="10.1" width="6" height="35.8" rx="3"/><rect x="283.5" y="20.5" width="6" height="15.0" rx="3"/><rect x="294.0" y="17.6" width="6" height="20.8" rx="3"/><rect x="304.5" y="24.0" width="6" height="8.0" rx="3"/><rect x="315.0" y="18.3" width="6" height="19.5" rx="3"/><rect x="325.5" y="24.0" width="6" height="8.0" rx="3"/><rect x="336.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="346.5" y="7.8" width="6" height="40.3" rx="3"/><rect x="357.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="367.5" y="9.8" width="6" height="36.4" rx="3"/><rect x="378.0" y="12.9" width="6" height="30.3" rx="3"/><rect x="388.5" y="17.0" width="6" height="21.9" rx="3"/></svg><span class="vdur">27:32</span></div>
+        <div class="vbub">«Yo lo veo <em>fácil</em>»</div>
+        <div class="vwho"><span class="vt"><i data-icon="taxi" data-size="26" data-sw="2"></i></span>Taxista · 35 años · probó la demo</div>
       </div>
-      <div class="vcard t" id="v2">
-        <div class="vhead"><div class="vic"><i data-icon="mic" data-size="32" data-sw="2"></i></div><div><div class="vn">Entrevista 2 · 29 nov</div><div class="vwho">Conductor con la licencia de su padre</div></div></div>
-        <div class="vq"><p>Tengo cierta idea… ronda en torno a los 25‑30</p><span>Sobre cuánto gana limpio por hora</span></div>
-        <div class="vq"><p>Sí, sin problema</p><span>¿Apuntarías ingresos y gastos cada día si tardas menos de un minuto?</span></div>
+      <div class="vcol t" id="v2">
+        <div class="vnote"><div class="vplay"><i data-icon="play" data-size="30" data-sw="2.4"></i></div><svg class="vwave" viewBox="0 0 399 56" preserveAspectRatio="none" fill="#1F9D6B" aria-hidden="true"><rect x="0.0" y="23.0" width="6" height="10.1" rx="3"/><rect x="10.5" y="12.5" width="6" height="30.9" rx="3"/><rect x="21.0" y="8.5" width="6" height="38.9" rx="3"/><rect x="31.5" y="18.3" width="6" height="19.3" rx="3"/><rect x="42.0" y="23.6" width="6" height="8.7" rx="3"/><rect x="52.5" y="15.4" width="6" height="25.1" rx="3"/><rect x="63.0" y="11.9" width="6" height="32.2" rx="3"/><rect x="73.5" y="7.9" width="6" height="40.3" rx="3"/><rect x="84.0" y="22.9" width="6" height="10.2" rx="3"/><rect x="94.5" y="23.4" width="6" height="9.2" rx="3"/><rect x="105.0" y="10.4" width="6" height="35.2" rx="3"/><rect x="115.5" y="11.9" width="6" height="32.2" rx="3"/><rect x="126.0" y="5.0" width="6" height="45.9" rx="3"/><rect x="136.5" y="8.6" width="6" height="38.8" rx="3"/><rect x="147.0" y="15.7" width="6" height="24.7" rx="3"/><rect x="157.5" y="16.8" width="6" height="22.4" rx="3"/><rect x="168.0" y="2.0" width="6" height="52.0" rx="3"/><rect x="178.5" y="16.9" width="6" height="22.2" rx="3"/><rect x="189.0" y="20.1" width="6" height="15.8" rx="3"/><rect x="199.5" y="22.4" width="6" height="11.2" rx="3"/><rect x="210.0" y="14.4" width="6" height="27.2" rx="3"/><rect x="220.5" y="14.1" width="6" height="27.9" rx="3"/><rect x="231.0" y="17.2" width="6" height="21.5" rx="3"/><rect x="241.5" y="15.4" width="6" height="25.2" rx="3"/><rect x="252.0" y="13.2" width="6" height="29.6" rx="3"/><rect x="262.5" y="10.5" width="6" height="35.0" rx="3"/><rect x="273.0" y="7.9" width="6" height="40.3" rx="3"/><rect x="283.5" y="13.6" width="6" height="28.7" rx="3"/><rect x="294.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="304.5" y="10.4" width="6" height="35.1" rx="3"/><rect x="315.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="325.5" y="16.1" width="6" height="23.8" rx="3"/><rect x="336.0" y="24.0" width="6" height="8.0" rx="3"/><rect x="346.5" y="15.0" width="6" height="26.0" rx="3"/><rect x="357.0" y="20.1" width="6" height="15.9" rx="3"/><rect x="367.5" y="13.6" width="6" height="28.8" rx="3"/><rect x="378.0" y="2.0" width="6" height="52.0" rx="3"/><rect x="388.5" y="15.3" width="6" height="25.4" rx="3"/></svg><span class="vdur">4:36</span></div>
+        <div class="vbub">«Sí, <em>sin problema</em>»</div>
+        <div class="vwho"><span class="vt"><i data-icon="taxi" data-size="26" data-sw="2"></i></span>Conductor · ¿apuntarlo cada día?</div>
       </div>
     </div>
     <div class="vchg t" id="vchg">
-      <div class="vlab">Lo que cambiamos</div>
-      <div class="vc"><div style="flex:1"><div class="bad">No entendía «jornada (opcional)»</div><div class="good">La carrera se asocia sola a la jornada</div></div><span class="vst ok">✓ Hecho</span></div>
-      <div class="vc"><div style="flex:1"><div class="bad">Se le olvidó la cuota de la emisora</div><div class="good">Aviso de gastos fijos</div></div><span class="vst next">Sprint 4</span></div>
+      <div class="vc ok"><span class="ci"><i data-icon="check" data-size="30" data-sw="2.8"></i></span>Jornada automática<small>Hecho</small></div>
+      <div class="vc next"><span class="ci"><i data-icon="bell" data-size="28" data-sw="2.2"></i></span>Aviso de gastos fijos<small>Sprint 4</small></div>
     </div>
     <p class="src-l">Fuente: grabaciones de las entrevistas del equipo (20 y 29 de noviembre de 2026)</p>
   </section>
 
-  
-<!-- 4 · OBJETIVO SMART -->
+  <!-- 4 · OBJETIVO SMART -->
   <section class="scene" id="s-smart" data-bg="#F3F1EC">
     <div class="glow"></div>
     <p class="eyebrow top-eyebrow">Nuestro objetivo</p>
@@ -523,6 +521,8 @@ const ICONS = {
   'taxi':'<path d="M10 2h4"/><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/>',
   'calendar-x':'<path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m14 14-4 4"/><path d="m10 14 4 4"/>',
   'mic':'<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>',
+  'play':'<polygon points="6 3 20 12 6 21 6 3" fill="currentColor"/>',
+  'bell':'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
   'chev-l':'<path d="m15 18-6-6 6-6"/>',
   'chev-r':'<path d="m9 18 6-6-6-6"/>',
   'max':'<path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/>'
