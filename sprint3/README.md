@@ -15,7 +15,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Competencia:** tabla ✗/✓ con Excel o libreta, Declarando, Cuéntica y Gridwise frente a NetTime, en dos pasos (primero los demás, luego entra NetTime). Fuentes: webs de Declarando y Gridwise, App Store y la reseña de Cuéntica en MakerStack (noviembre de 2026).
 - **Demo en vivo:** diapositiva de paso con los tres momentos de la demo, el botón y un QR a la app del Sprint 3 (https://pablofranb.github.io/nettime-demo-s3/). El cierre apunta ahora a la misma app.
 - **Vídeo de reserva:** el botón «Ver el vídeo» de la diapositiva de la demo (o la tecla **V**) abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.
-- **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART con las cinco letras visibles a la vez.
+- **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART reformulado con las entrevistas: taxistas de Madrid con licencia propia; menos de 1 minuto por jornada (Antonio tardó unos 2,5 en la prueba) y 4 de cada 5 jornadas registradas; hoy estiman su neto en 20-30 €/h a ojo («Esa cuenta no la hago»); piloto de 8 semanas antes del 31 de mayo de 2027.
 
 ## Demo y vídeo de reserva (plan B)
 
