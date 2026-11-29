@@ -10,7 +10,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Usuario y comprador:** Carlos (31, nuevo, licencia propia desde hace 1 año) y Manolo (58, veterano, 30 años de taxista). Ambos usan y pagan NetTime. Personas basadas en las entrevistas.
 - **Customer journey:** una fila por persona con sus tres momentos (durante el turno, al acabar, a fin de mes) y al final el puente a la solución.
 - **Validación:** tres citas literales con su contexto («Estaría muy bien… registrarle cuando entra a trabajar y cuando sale», «Yo lo veo fácil», «Cada vez que hago un servicio lo apunto»), con una nota de voz y los dos perfiles entrevistados.
-- **Próximos pasos (Sprint 4):** versión para jefes con asalariados, tarjeta vinculada para importar gastos y avisos cuando falta un gasto habitual.
+- **Próximos pasos (Sprint 4):** versión para jefes con asalariados, tarjeta vinculada para importar gastos, avisos cuando falta un gasto habitual y explorar la conexión con PideTaxi (app de ARTE) para que las carreras se sumen solas, idea de un taxista entrevistado.
 - Quitadas del Sprint 2: el chat «¿Cuánto gano de verdad?» (lo sustituirá la tabla de competencia) y el móvil simulado «Apuntas. Ves. Decides.» (lo sustituye la demo en vivo).
 - **Competencia:** tabla ✗/✓ con Excel o libreta, Declarando, Cuéntica y Gridwise frente a NetTime, en dos pasos (primero los demás, luego entra NetTime). Fuentes: webs de Declarando y Gridwise, App Store y la reseña de Cuéntica en MakerStack (noviembre de 2026).
 - **Demo en vivo:** diapositiva de paso con los tres momentos de la demo, el botón y un QR a la app del Sprint 3 (https://pablofranb.github.io/nettime-demo-s3/). El cierre apunta ahora a la misma app.
