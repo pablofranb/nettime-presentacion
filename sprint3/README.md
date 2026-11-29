@@ -17,18 +17,17 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Vídeo de reserva:** la tecla **V** abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.
 - **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART con las cinco letras visibles a la vez.
 
-## Vídeo de reserva (plan B)
+## Demo y vídeo de reserva (plan B)
 
-Grabadlo con la app abierta en https://pablofranb.github.io/nettime-demo-s3/ (Mac: Cmd+Mayús+5; Windows: Win+Alt+R o OBS), con voz, en 1080p y de unos 90 segundos. Guardadlo como `sprint3/video/demo.mp4` (H.264, mejor por debajo de 20 MB).
+La demo en directo y el vídeo siguen el mismo guion: si algo falla, pulsáis **V** y el vídeo cuenta exactamente lo mismo. Regla del profesor: no explicar botones, sino contar la historia de Carlos resolviendo su problema.
 
-| Tiempo | Pantalla | Qué decir |
-|---|---|---|
-| 0–10 s | Resumen | «Esto es lo que ve Carlos al abrir NetTime: lo que factura y lo que de verdad le queda.» |
-| 10–35 s | Registrar jornada | Apuntar el total del taxímetro y la hora de inicio y de fin. «NetTime separa el IVA solo y el neto sale al momento.» |
-| 35–50 s | Gastos rápidos | Un toque en «Repostaje». «Sus gastos de siempre, con un toque, y va a la jornada de hoy.» |
-| 50–65 s | Jornadas | Abrir una jornada. «Aquí ve qué cobró y qué gastó en cada una.» |
-| 65–85 s | Días y horarios | El semáforo. «En verde, los días que le compensan; en rojo, los que no.» |
-| 85–90 s | — | «Deja de trabajar a ciegas.» |
+| Bloque | Qué decís | Qué se ve | Tiempo |
+|---|---|---|---|
+| Contexto | «Recordad a Carlos. Lleva un año con licencia propia. Acaba el turno y, como siempre, no sabe si hoy le ha compensado. Abre NetTime.» | El resumen de NetTime ya abierto (no hay login) | 30 s |
+| Momento clave | «Solo apunta lo que marca el taxímetro y a qué hora empezó y acabó; el IVA lo separa NetTime. ¿Ha repostado? Un toque. Y ya ve lo que de verdad le queda hoy y cuánto ha ganado por hora.» | Registrar jornada (185 € de taxímetro, 7:00–15:00) → gasto rápido «Repostaje» → el resumen cambia | 60 s |
+| Resultado | «En menos de un minuto, Carlos sabe lo que nunca sabía: cuánto gana limpio por hora. Y con sus datos ve en verde los días que le compensan y en rojo los que no. Esto es lo que nos dijeron los taxistas…» | Días y horarios con el semáforo | 30 s |
+
+Cómo grabarlo: uno habla y otro mueve el ratón; puntero de color grande; navegador a pantalla completa, sin marcadores ni pestañas; tutorial cerrado antes de empezar; practicadlo 5 veces. Mac: Cmd+Mayús+5 con el micrófono activado; Windows: OBS Studio. Exportad en MP4 y guardadlo como `sprint3/video/demo.mp4`.
 
 ## Pendiente
 
