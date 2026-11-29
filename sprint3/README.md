@@ -21,11 +21,15 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 
 La demo en directo y el vídeo siguen el mismo guion: si algo falla, pulsáis **V** y el vídeo cuenta exactamente lo mismo. Regla del profesor: no explicar botones, sino contar la historia de Carlos resolviendo su problema.
 
-| Bloque | Qué decís | Qué se ve | Tiempo |
-|---|---|---|---|
-| Contexto | «Recordad a Carlos. Lleva un año con licencia propia. Acaba el turno y, como siempre, no sabe si hoy le ha compensado. Abre NetTime.» | El resumen de NetTime ya abierto (no hay login) | 30 s |
-| Momento clave | «Solo apunta lo que marca el taxímetro y a qué hora empezó y acabó; el IVA lo separa NetTime. ¿Ha repostado? Un toque. Y ya ve lo que de verdad le queda hoy y cuánto ha ganado por hora.» | Registrar jornada (185 € de taxímetro, 7:00–15:00) → gasto rápido «Repostaje» → el resumen cambia | 60 s |
-| Resultado | «En menos de un minuto, Carlos sabe lo que nunca sabía: cuánto gana limpio por hora. Y con sus datos ve en verde los días que le compensan y en rojo los que no. Esto es lo que nos dijeron los taxistas…» | Días y horarios con el semáforo | 30 s |
+| Segundo | Qué se ve | Qué decís |
+|---|---|---|
+| 0–30 | El resumen de Carlos | «Recordad a Carlos. Lleva un año con su propia licencia. Acaba de terminar el turno y, como siempre, no sabe si hoy le ha compensado. Abre NetTime.» |
+| 30–46 | Registra la jornada de 7 a 3 | «Solo apunta cuándo empezó y cuándo acabó: de siete a tres.» |
+| 46–62 | Añade 185 € | «Y lo que marca el taxímetro: 185 euros. El IVA lo separa NetTime: 168 son suyos y 16 son de Hacienda.» |
+| 62–72 | Un toque en «Repostaje» | «¿Ha echado gasolina? Un toque: ya la tiene en su plantilla.» |
+| 72–90 | Vuelve a lo que le queda | «Y ya ve lo que de verdad le queda, y cuánto gana limpio por cada hora. Lo que antes calculaba a ojo, ahora lo sabe en segundos.» |
+| 90–101 | Hucha: reserva fiscal | «Además, sabe cuánto tiene que apartar para Hacienda. Sin sustos en el trimestre.» |
+| 101–120 | Días y horarios: semáforo | «Y con sus datos ve en verde los días que le compensan y en rojo los que no. Esto es lo que nos dijeron los taxistas…» |
 
 Cómo grabarlo: uno habla y otro mueve el ratón; puntero de color grande; navegador a pantalla completa, sin marcadores ni pestañas; tutorial cerrado antes de empezar; practicadlo 5 veces. Mac: Cmd+Mayús+5 con el micrófono activado; Windows: OBS Studio. Exportad en MP4 y guardadlo como `sprint3/video/demo.mp4`.
 
