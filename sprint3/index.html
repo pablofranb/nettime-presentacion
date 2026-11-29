@@ -250,6 +250,17 @@ body.idle{cursor:none}
 .vc.ok small{background:#DDF4E6;color:var(--deep)}
 .vc.next small{background:#ECE6FB;color:var(--purple)}
 
+/* 4b · próximos pasos */
+.nrow{position:absolute;top:370px;left:0;right:0;display:flex;justify-content:center;gap:40px}
+.ncard{width:520px;background:#fff;border:1.5px solid #ECE9E2;border-radius:36px;padding:48px 44px 46px;box-shadow:0 30px 70px -40px rgba(20,32,26,.4);display:flex;flex-direction:column;gap:18px;opacity:0;transform:translateY(46px) scale(.97)}
+.ncard.show{opacity:1;transform:none}
+.nic{width:120px;height:120px;border-radius:34px;display:grid;place-items:center;margin-bottom:14px}
+.ncard:nth-child(1) .nic{background:#DDF4E6;color:var(--deep)}
+.ncard:nth-child(2) .nic{background:#E8EFFC;color:var(--blue)}
+.ncard:nth-child(3) .nic{background:#ECE6FB;color:var(--purple)}
+.nt{font-size:44px;font-weight:700;letter-spacing:-.025em;line-height:1.08;text-wrap:balance}
+.ns{font-size:26px;color:var(--muted);font-weight:500;line-height:1.35;text-wrap:balance}
+
 /* 4 · objetivo SMART */
 .smart-title{position:absolute;top:150px;left:0;right:0;text-align:center;font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1;transition:opacity .5s ease,transform .7s var(--ease)}
 .tiles{position:absolute;left:150px;right:150px;top:380px;display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
@@ -459,7 +470,22 @@ body.idle{cursor:none}
     <p class="src-l">Fuente: grabaciones de las entrevistas del equipo (20 y 29 de noviembre de 2026)</p>
   </section>
 
-  <!-- 4 · OBJETIVO SMART -->
+  <!-- 4b · PRÓXIMOS PASOS -->
+  <section class="scene" id="s-next" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed">
+      <p class="eyebrow">Próximos pasos</p>
+      <h1>En el Sprint 4</h1>
+    </div>
+    <div class="nrow" id="nrow">
+      <div class="ncard t"><div class="nic"><i data-icon="users" data-size="60" data-sw="1.8"></i></div><div class="nt">Versión para jefes</div><div class="ns">Con asalariados: su jornada y lo que deja cada coche</div></div>
+      <div class="ncard t"><div class="nic"><i data-icon="card" data-size="60" data-sw="1.8"></i></div><div class="nt">Tarjeta vinculada</div><div class="ns">Los gastos se importan y se clasifican solos</div></div>
+      <div class="ncard t"><div class="nic"><i data-icon="bell" data-size="60" data-sw="1.8"></i></div><div class="nt">Avisos de gastos</div><div class="ns">Si falta un gasto habitual de otros meses, te avisa</div></div>
+    </div>
+  </section>
+
+  
+<!-- 4 · OBJETIVO SMART -->
   <section class="scene" id="s-smart" data-bg="#F3F1EC">
     <div class="glow"></div>
     <p class="eyebrow top-eyebrow">Nuestro objetivo</p>
@@ -520,6 +546,8 @@ const ICONS = {
   'mic':'<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/>',
   'play':'<polygon points="6 3 20 12 6 21 6 3" fill="currentColor"/>',
   'bell':'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+  'users':'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
+  'card':'<rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/>',
   'chev-l':'<path d="m15 18-6-6 6-6"/>',
   'chev-r':'<path d="m9 18 6-6-6-6"/>',
   'max':'<path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/>'
@@ -698,6 +726,10 @@ function applyAyuda(st,anim){
 const vbubs=[...document.querySelectorAll('#v1 .vbub')], v2=document.getElementById('v2');
 function applyValid(st){ vbubs.forEach(b=>b.classList.toggle('show', st>=0)); v2.classList.toggle('show', st>=0); }
 
+/* ---------- 4b · próximos pasos ---------- */
+const ncards=[...document.querySelectorAll('#nrow .ncard')];
+function applyNext(st){ ncards.forEach((c,k)=>c.classList.toggle('show', st>=k)); }
+
 /* ---------- 4 · objetivo SMART ---------- */
 const tiles=[...document.querySelectorAll('#tiles .tile')];
 function applySmart(st){
@@ -714,6 +746,7 @@ const SCENES=[
   {id:'s-comp', steps:5, brand:true, apply:applyComp},
   {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
   {id:'s-valid', steps:1, brand:true, apply:applyValid},
+  {id:'s-next', steps:3, brand:true, apply:applyNext},
   {id:'s-smart', steps:6, brand:true, apply:applySmart},
   {id:'s-close', steps:1, brand:false, apply:null}
 ];
@@ -738,7 +771,7 @@ function go(i){
 const next=()=>go(cur+1), prev=()=>go(cur-1);
 
 hydrate();
-applyProblema(0,false); applyJourney(0); applyComp(0,false); applyAyuda(0,false); applyValid(0); applySmart(0);
+applyProblema(0,false); applyJourney(0); applyComp(0,false); applyAyuda(0,false); applyValid(0); applyNext(0); applySmart(0);
 
 /* escala al tamaño de pantalla */
 const stage=document.getElementById('stage');
