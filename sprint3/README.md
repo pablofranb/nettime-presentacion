@@ -23,13 +23,15 @@ La demo en directo y el vídeo siguen el mismo guion: si algo falla, pulsáis **
 
 | Segundo | Qué se ve | Qué decís |
 |---|---|---|
-| 0–30 | El resumen de Carlos | «Recordad a Carlos. Lleva un año con su propia licencia. Acaba de terminar el turno y, como siempre, no sabe si hoy le ha compensado. Abre NetTime.» |
-| 30–46 | Registra la jornada de 7 a 3 | «Solo apunta cuándo empezó y cuándo acabó: de siete a tres.» |
-| 46–62 | Añade 185 € | «Y lo que marca el taxímetro: 185 euros. El IVA lo separa NetTime: 168 son suyos y 16 son de Hacienda.» |
-| 62–72 | Un toque en «Repostaje» | «¿Ha echado gasolina? Un toque: ya la tiene en su plantilla.» |
-| 72–90 | Vuelve a lo que le queda | «Y ya ve lo que de verdad le queda, y cuánto gana limpio por cada hora. Lo que antes calculaba a ojo, ahora lo sabe en segundos.» |
-| 90–101 | Hucha: reserva fiscal | «Además, sabe cuánto tiene que apartar para Hacienda. Sin sustos en el trimestre.» |
-| 101–120 | Días y horarios: semáforo | «Y con sus datos ve en verde los días que le compensan y en rojo los que no. Esto es lo que nos dijeron los taxistas…» |
+| 0–30 | El resumen de Carlos | «¿Os acordáis de Carlos? Lleva un año con su propia licencia. Al acabar el turno sabe lo que ha facturado, pero no lo que le queda: entre la gasolina, la cuota de autónomos, el IVA y Hacienda, se le van más de 40 de cada 100 euros. Por eso abre NetTime. Lo primero que ve, arriba y en grande, es lo que de verdad le queda esta semana, y cuánto es por cada hora.» |
+| 30–46 | Registra la jornada | «Ahora apunta su turno de hoy. No tiene que contar carreras ni rellenar nada raro: solo cuándo empezó y cuándo acabó. De siete a tres, ocho horas.» |
+| 46–62 | Añade 185 € | «Después, lo que marca el taxímetro: 185 euros. Y aquí está la primera sorpresa: no son todos suyos. NetTime separa el IVA solo: 168 son de Carlos y 16 de Hacienda.» |
+| 62–72 | Un toque en «Repostaje» | «¿Ha echado gasolina? No escribe nada: un toque en su gasto de siempre, 50 euros, y queda apuntado en esta jornada.» |
+| 72–90 | Lo que le queda | «Y ya lo tiene: lo que de verdad le queda y cuánto gana limpio por cada hora. Lo que antes hacía de cabeza al llegar a casa, o no hacía nunca, ahora lo sabe en segundos.» |
+| 90–101 | Hucha: reserva fiscal | «Además, sabe cuánto tiene que apartar para Hacienda. Así, cuando llega el trimestre, el dinero ya está ahí y no hay sustos.» |
+| 101–116 | Días y horarios: semáforo | «Y lo mejor: con sus propios datos ve qué días y qué horas le compensan. En verde, los que le dejan más por hora; en rojo, los que no. Ya no trabaja a ciegas. Y esto es lo que nos dijeron los taxistas…» |
+
+El vídeo con voz (1:56) está en `video/demo.mp4`; la tecla V lo reproduce.
 
 Cómo grabarlo: uno habla y otro mueve el ratón; puntero de color grande; navegador a pantalla completa, sin marcadores ni pestañas; tutorial cerrado antes de empezar; practicadlo 5 veces. Mac: Cmd+Mayús+5 con el micrófono activado; Windows: OBS Studio. Exportad en MP4 y guardadlo como `sprint3/video/demo.mp4`.
 
