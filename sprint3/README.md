@@ -17,6 +17,9 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Vídeo de reserva:** el botón «Ver el vídeo» de la diapositiva de la demo (o la tecla **V**) abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.
 - **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART reformulado con las entrevistas: taxistas de Madrid con licencia propia; menos de 1 minuto por jornada (Antonio tardó unos 2,5 en la prueba) y 4 de cada 5 jornadas registradas; hoy estiman su neto en 20-30 €/h a ojo («Esa cuenta no la hago»); piloto de 8 semanas antes del 31 de mayo de 2027.
 
+- **Anexo de respaldo:** «Cada cita, en su minuto» (cada cita con su audio y minuto) y «Las dos entrevistas» (la ficha de la hoja de cada entrevistado, con las valoraciones 1-5 en puntos).
+- **Criterio SMART unificado:** menos de 1 minuto (la hoja de entrevistas ya cuenta ≤ 60 s y sin ayuda).
+
 ## Demo y vídeo de reserva (plan B)
 
 La demo en directo y el vídeo siguen el mismo guion: si algo falla, pulsáis **V** y el vídeo cuenta exactamente lo mismo. Regla del profesor: no explicar botones, sino contar la historia de Carlos resolviendo su problema.

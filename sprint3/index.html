@@ -241,6 +241,37 @@ body.idle{cursor:none}
 .annex h1{font-size:140px;font-weight:700;letter-spacing:-.04em;line-height:1}
 .annex p{font-size:34px;color:var(--muted);font-weight:500}
 
+/* anexo · citas con su minuto */
+.ctbl{position:absolute;top:290px;left:150px;right:150px;display:grid;grid-template-columns:1fr 300px 250px;column-gap:24px}
+.ctbl .h{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:14px}
+.ctbl .q,.ctbl .w,.ctbl .m{border-top:1.5px solid #E4E1DA;height:76px;display:flex;align-items:center}
+.ctbl .q{font-size:28px;font-weight:600;letter-spacing:-.01em}
+.ctbl .w span{font-size:20px;font-weight:600;background:#fff;border:1.5px solid #E7E3DA;border-radius:999px;padding:6px 16px}
+.ctbl .w span.c{background:#ECE6FB;border-color:#ECE6FB;color:var(--purple)}
+.ctbl .w span.a{background:#DDF4E6;border-color:#DDF4E6;color:var(--deep)}
+.ctbl .m{font-size:24px;font-weight:700;color:var(--deep);font-variant-numeric:tabular-nums;gap:10px}
+.ctbl .m small{font-size:18px;font-weight:500;color:var(--muted)}
+.ctbl .u{font-size:18px;color:var(--muted);font-weight:500;margin-left:10px}
+
+/* anexo · fichas de las entrevistas */
+.fichas{position:absolute;top:290px;left:0;right:0;display:flex;justify-content:center;gap:40px}
+.ficha{width:790px;background:#fff;border:1.5px solid #ECE9E2;border-radius:32px;padding:34px 40px 30px;box-shadow:0 30px 70px -40px rgba(20,32,26,.4)}
+.fhead{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.fhead b{font-size:34px;font-weight:700;letter-spacing:-.02em}
+.fhead span{font-size:20px;color:var(--muted);font-weight:500}
+.fkv{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 24px}
+.fkv div{background:#F3F1EC;border-radius:16px;padding:12px 14px}
+.fkv small{display:block;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fkv strong{display:block;font-size:26px;font-weight:700;margin-top:4px;letter-spacing:-.01em}
+.fneeds{display:grid;grid-template-columns:230px 1fr 1fr;row-gap:12px;column-gap:16px;align-items:center}
+.fneeds .t{font-size:16px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.fneeds .n{font-size:22px;font-weight:600}
+.dots{display:flex;gap:7px}
+.dots i{width:22px;height:22px;border-radius:50%;background:#ECEAE4}
+.dots.imp i.on{background:var(--green)}
+.dots.sat i.on{background:var(--blue)}
+.fnote{position:absolute;left:150px;right:150px;top:790px;text-align:center;font-size:21px;color:var(--muted);font-weight:500}
+
 /* cierre */
 #s-close .center-logo{top:150px;color:#fff;gap:30px}
 #s-close .tagline{color:var(--mint)}
@@ -455,6 +486,23 @@ body.idle{cursor:none}
   </section>
 
   
+  <!-- ANEXO · CITAS Y MINUTOS -->
+  <section class="scene" id="s-citas" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo · Respaldo</p><h1>Cada cita, en su minuto</h1></div>
+    <div class="ctbl"><div class="h">Lo que dijo</div><div class="h">Quién</div><div class="h">Audio · minuto</div><div class="q">«Esa cuenta no la hago»</div><div class="w"><span class="a">Taxista veterano</span></div><div class="m">13:04<small>audio del 20/11</small></div><div class="q">«Por encima… 20-25 €/h»</div><div class="w"><span class="a">Taxista veterano</span></div><div class="m">12:09<small>audio del 20/11</small></div><div class="q">«Yo lo veo fácil»</div><div class="w"><span class="a">Taxista veterano</span></div><div class="m">20:56<small>audio del 20/11</small></div><div class="q">«Estaría muy bien… registrarle cuando entra a trabajar y cuando sale»</div><div class="w"><span class="a">Taxista veterano</span></div><div class="m">21:28<small>audio del 20/11</small></div><div class="q">«PideTaxi… de ahí te lo saca directamente»</div><div class="w"><span class="a">Taxista veterano</span></div><div class="m">24:52<small>audio del 20/11</small></div><div class="q">«Tengo cierta idea… ronda en torno a los 25-30 la hora»</div><div class="w"><span class="c">Conductor colaborador</span></div><div class="m">00:10<small>audio del 29/11</small></div><div class="q">«Sí, sin problema»</div><div class="w"><span class="c">Conductor colaborador</span></div><div class="m">04:09<small>audio del 29/11</small></div><div class="q">«Cada vez que hago un servicio lo apunto»</div><div class="w"><span class="c">Conductor colaborador</span></div><div class="m">04:14<small>audio del 29/11</small></div></div>
+    <p class="src-l">Fuente: grabaciones de las entrevistas del equipo (20 y 29 de noviembre de 2026)</p>
+  </section>
+
+  <!-- ANEXO · FICHAS DE LAS ENTREVISTAS -->
+  <section class="scene" id="s-fichas" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo · Respaldo</p><h1>Las dos entrevistas</h1></div>
+    <div class="fichas"><div class="ficha"><div class="fhead"><b>Taxista veterano</b><span>Audio del 20/11 · 27 min</span></div><div class="fkv"><div><small>Licencia</small><strong>Propia</strong></div><div><small>Horas/sem.</small><strong>~50</strong></div><div><small>Cree ganar</small><strong>25 €/h</strong></div><div><small>Probó la demo</small><strong>Con ayuda</strong></div></div><div class="fneeds"><span></span><span class="t">Importancia</span><span class="t">Satisfacción hoy</span><span class="n">Ganar limpio</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><span class="n">Apuntar gastos</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><span class="n">Horas y zonas</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><span class="n">Combustible</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Papeles y gestoría</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div><div class="ficha"><div class="fhead"><b>Conductor colaborador</b><span>Audio del 29/11 · 5 min</span></div><div class="fkv"><div><small>Licencia</small><strong>Del padre</strong></div><div><small>Horas/sem.</small><strong>~53</strong></div><div><small>Cree ganar</small><strong>25-30 €/h</strong></div><div><small>Probó la demo</small><strong>No</strong></div></div><div class="fneeds"><span></span><span class="t">Importancia</span><span class="t">Satisfacción hoy</span><span class="n">Ganar limpio</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Apuntar gastos</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Horas y zonas</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Combustible</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Papeles y gestoría</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div></div>
+    <p class="fnote">Valoraciones de 1 a 5 puestas por el equipo a partir de lo que dijo cada uno</p>
+    <p class="src-l">Fuente: hoja de entrevistas del equipo (Sprint 3)</p>
+  </section>
+
 <!-- CIERRE -->
   <section class="scene grid" id="s-close" data-bg="#10201A">
     <div class="center-logo"><span data-logo="170"></span><p class="tagline">Deja de trabajar a ciegas</p></div>
@@ -644,7 +692,9 @@ const SCENES=[
   {id:'s-next', steps:4, brand:true, apply:applyNext},
   {id:'s-close', steps:1, brand:false, apply:null},
   {id:'s-annex', steps:1, brand:true, apply:null},
-  {id:'s-smart', steps:1, brand:true, apply:()=>applySmart(6)}
+  {id:'s-smart', steps:1, brand:true, apply:()=>applySmart(6)},
+  {id:'s-citas', steps:1, brand:true, apply:null},
+  {id:'s-fichas', steps:1, brand:true, apply:null}
 ];
 const FLAT=[]; SCENES.forEach((s,si)=>{for(let k=0;k<s.steps;k++) FLAT.push([si,k]);});
 const brand=document.getElementById('brand'), progress=document.getElementById('progress'), countEl=document.getElementById('count');
