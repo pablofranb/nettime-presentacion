@@ -14,7 +14,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - Quitadas del Sprint 2: el chat «¿Cuánto gano de verdad?» (lo sustituirá la tabla de competencia) y el móvil simulado «Apuntas. Ves. Decides.» (lo sustituye la demo en vivo).
 - **Competencia:** tabla ✗/✓ con Excel o libreta, Declarando, Cuéntica y Gridwise frente a NetTime, en dos pasos (primero los demás, luego entra NetTime). Fuentes: webs de Declarando y Gridwise, App Store y la reseña de Cuéntica en MakerStack (noviembre de 2026).
 - **Demo en vivo:** diapositiva de paso con los tres momentos de la demo, el botón y un QR a la app del Sprint 3 (https://pablofranb.github.io/nettime-demo-s3/). El cierre apunta ahora a la misma app.
-- **Vídeo de reserva:** la tecla **V** abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.
+- **Vídeo de reserva:** el botón «Ver el vídeo» de la diapositiva de la demo (o la tecla **V**) abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.
 - **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART con las cinco letras visibles a la vez.
 
 ## Demo y vídeo de reserva (plan B)
