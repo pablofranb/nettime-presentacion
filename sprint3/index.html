@@ -115,22 +115,18 @@ body.idle{cursor:none}
 .pwhy{font-size:22px;color:var(--muted);line-height:1.4;border-top:1.5px solid #ECE9E2;padding-top:20px}
 .pwhy b{color:var(--ink);font-weight:600}
 
-/* 1c · customer journey */
-.jrow{position:absolute;top:300px;left:0;right:0;display:flex;justify-content:center;align-items:stretch;gap:24px}
-.jarrow{align-self:center;color:#C9C6BF;opacity:0;transition:opacity .5s ease .2s}
-.jarrow.show{opacity:1}
-.jcard{width:500px;background:#fff;border:1.5px solid #ECE9E2;border-radius:32px;padding:38px 36px 36px;box-shadow:0 30px 70px -40px rgba(20,32,26,.4);display:flex;flex-direction:column;gap:22px;opacity:0;transform:translateY(40px)}
-.jcard.show{opacity:1;transform:none}
-.jhead{display:flex;align-items:center;gap:18px}
-.jic{width:84px;height:84px;border-radius:24px;background:#FCE3E3;color:#D93B41;display:grid;place-items:center;flex:none}
-.jn{font-size:18px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-.jt{font-size:34px;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin-top:4px}
-.jfeel{white-space:nowrap;font-size:27px;font-weight:600;color:#C7353B;letter-spacing:-.01em;line-height:1.25}
-.jline{display:flex;align-items:flex-start;gap:14px;font-size:23px;color:#3C4440;line-height:1.35;padding-top:16px;border-top:1.5px solid #F0EEE8}
-.jline+.jline{border-top:0;padding-top:0}
-.ini{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;font-weight:700;flex:none;margin-top:-1px}
-.ini.c{background:#DDF4E6;color:var(--deep)}
-.ini.m{background:#ECE6FB;color:var(--purple)}
+/* 1c · customer journey (una fila por persona) */
+.jrows{position:absolute;top:320px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:56px}
+.jr{display:flex;align-items:center;gap:18px;opacity:0;transform:translateY(36px)}
+.jr.show{opacity:1;transform:none}
+.jwho{width:200px;display:flex;flex-direction:column;align-items:center;gap:8px;flex:none}
+.jwho svg{width:96px;height:96px}
+.jwho b{font-size:30px;font-weight:700;letter-spacing:-.02em}
+.jm{width:455px;height:160px;background:#fff;border:1.5px solid #ECE9E2;border-radius:28px;padding:0 28px;display:flex;align-items:center;gap:22px;box-shadow:0 24px 60px -40px rgba(20,32,26,.45)}
+.jic{width:76px;height:76px;border-radius:22px;background:#FCE3E3;color:#D93B41;display:grid;place-items:center;flex:none}
+.jn{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.jq{white-space:nowrap;font-size:28px;font-weight:700;color:#C7353B;letter-spacing:-.015em;line-height:1.15;margin-top:6px}
+.jarrow{color:#C9C6BF}
 .jfix{position:absolute;left:50%;top:880px;transform:translate(-50%,24px);display:flex;align-items:center;gap:16px;background:var(--night);color:#fff;font-size:30px;font-weight:600;padding:22px 40px;border-radius:999px;box-shadow:0 0 0 6px rgba(126,224,168,.14),0 24px 50px -20px rgba(16,32,26,.5);opacity:0;white-space:nowrap;transition:opacity .5s ease,transform .7s var(--ease)}
 .jfix b{color:var(--mint)}
 .jfix.show{opacity:1;transform:translate(-50%,0)}
@@ -353,33 +349,14 @@ body.idle{cursor:none}
       <p class="eyebrow">Dónde le duele</p>
       <h1>Tres momentos, tres problemas</h1>
     </div>
-    <div class="jrow" id="jrow">
-      <div class="jcard t">
-        <div class="jhead"><div class="jic"><i data-icon="clock" data-size="44" data-sw="2"></i></div><div><div class="jn">1 · Durante el turno</div><div class="jt">No sabe qué horas rinden</div></div></div>
-        <p class="jfeel">«Trabajo a ciegas»</p>
-        <div class="jline"><span class="ini c">C</span>Sale cuando puede y espera tener suerte.</div>
-        <div class="jline"><span class="ini m">M</span>Lo apunta en papel; propinas y gastos se pierden.</div>
-      </div>
-      <div class="jarrow"><i data-icon="arrow" data-size="40" data-sw="2.4"></i></div>
-      <div class="jcard t">
-        <div class="jhead"><div class="jic"><i data-icon="taxi" data-size="44" data-sw="2"></i></div><div><div class="jn">2 · Al acabar la jornada</div><div class="jt">Sabe lo facturado, no lo ganado</div></div></div>
-        <p class="jfeel">«¿Me ha compensado?»</p>
-        <div class="jline"><span class="ini c">C</span>Agotado tras 10 horas, sin saber qué le queda.</div>
-        <div class="jline"><span class="ini m">M</span>Suma la libreta y calcula «a ojo».</div>
-      </div>
-      <div class="jarrow"><i data-icon="arrow" data-size="40" data-sw="2.4"></i></div>
-      <div class="jcard t">
-        <div class="jhead"><div class="jic"><i data-icon="calendar-x" data-size="44" data-sw="2"></i></div><div><div class="jn">3 · A fin de mes</div><div class="jt">Llegan cuota, seguro e impuestos</div></div></div>
-        <p class="jfeel">«Me queda menos de lo que creía»</p>
-        <div class="jline"><span class="ini c">C</span>Los gastos se comen lo que creía ganado.</div>
-        <div class="jline"><span class="ini m">M</span>Olvida un gasto fijo, como la emisora.</div>
-      </div>
+    <div class="jrows">
+      <div class="jr t" id="jrC"><div class="jwho"><svg viewBox="0 0 200 200" role="img" aria-label="Carlos"><defs><clipPath id="avC2"><circle cx="100" cy="100" r="100"/></clipPath></defs><circle cx="100" cy="100" r="100" fill="#DDF4E6"/><g clip-path="url(#avC2)"><path d="M28 200C28 152 60 136 100 136s72 16 72 64z" fill="#2F6FDB"/><path d="M84 136l16 22 16-22z" fill="#fff"/><rect x="86" y="112" width="28" height="30" rx="12" fill="#D9A47E"/><circle cx="62" cy="92" r="9" fill="#E8B892"/><circle cx="138" cy="92" r="9" fill="#E8B892"/><ellipse cx="100" cy="88" rx="38" ry="44" fill="#E8B892"/><path d="M61 84C58 50 80 36 103 36c25 0 41 15 37 48-6-17-19-25-39-25-17 0-31 8-40 25z" fill="#2B2118"/><path d="M80 80h13M107 80h13" stroke="#2B2118" stroke-width="3.5" stroke-linecap="round"/><circle cx="87" cy="92" r="3.6" fill="#2B2118"/><circle cx="113" cy="92" r="3.6" fill="#2B2118"/><path d="M89 113q11 6 22 0" stroke="#8A4B32" stroke-width="3.5" fill="none" stroke-linecap="round"/></g></svg><b>Carlos</b></div><div class="jm"><div class="jic"><i data-icon="clock" data-size="40" data-sw="2"></i></div><div><div class="jn">Durante el turno</div><div class="jq">«Trabajo a ciegas»</div></div></div><div class="jarrow"><i data-icon="arrow" data-size="34" data-sw="2.4"></i></div><div class="jm"><div class="jic"><i data-icon="taxi" data-size="40" data-sw="2"></i></div><div><div class="jn">Al acabar</div><div class="jq">«¿Me ha compensado?»</div></div></div><div class="jarrow"><i data-icon="arrow" data-size="34" data-sw="2.4"></i></div><div class="jm"><div class="jic"><i data-icon="calendar-x" data-size="40" data-sw="2"></i></div><div><div class="jn">A fin de mes</div><div class="jq">«Me queda menos»</div></div></div></div>
+      <div class="jr t" id="jrM"><div class="jwho"><svg viewBox="0 0 200 200" role="img" aria-label="Manolo"><defs><clipPath id="avM2"><circle cx="100" cy="100" r="100"/></clipPath></defs><circle cx="100" cy="100" r="100" fill="#ECE6FB"/><g clip-path="url(#avM2)"><path d="M28 200C28 152 60 136 100 136s72 16 72 64z" fill="#6C716E"/><path d="M84 136l16 22 16-22z" fill="#F3F1EC"/><rect x="86" y="112" width="28" height="30" rx="12" fill="#C98F69"/><circle cx="62" cy="92" r="9" fill="#DDA77F"/><circle cx="138" cy="92" r="9" fill="#DDA77F"/><ellipse cx="100" cy="88" rx="38" ry="44" fill="#DDA77F"/><path d="M62 92c-4-22 0-36 10-42-2 14 0 28-4 42zM138 92c4-22 0-36-10-42 2 14 0 28 4 42z" fill="#C9C6BF"/><path d="M78 79h14M108 79h14" stroke="#9C9890" stroke-width="3.5" stroke-linecap="round"/><circle cx="86" cy="91" r="9" fill="none" stroke="#4A4F4C" stroke-width="2.5"/><circle cx="114" cy="91" r="9" fill="none" stroke="#4A4F4C" stroke-width="2.5"/><path d="M95 91h10" stroke="#4A4F4C" stroke-width="2.5"/><circle cx="86" cy="91" r="3" fill="#2B2118"/><circle cx="114" cy="91" r="3" fill="#2B2118"/><path d="M84 108q16-9 32 0q-16 6-32 0z" fill="#C9C6BF"/><path d="M90 118q10 4 20 0" stroke="#8A4B32" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg><b>Manolo</b></div><div class="jm"><div class="jic"><i data-icon="clock" data-size="40" data-sw="2"></i></div><div><div class="jn">Durante el turno</div><div class="jq">«Lo apunto en papel»</div></div></div><div class="jarrow"><i data-icon="arrow" data-size="34" data-sw="2.4"></i></div><div class="jm"><div class="jic"><i data-icon="taxi" data-size="40" data-sw="2"></i></div><div><div class="jn">Al acabar</div><div class="jq">«Lo calculo a ojo»</div></div></div><div class="jarrow"><i data-icon="arrow" data-size="34" data-sw="2.4"></i></div><div class="jm"><div class="jic"><i data-icon="calendar-x" data-size="40" data-sw="2"></i></div><div><div class="jn">A fin de mes</div><div class="jq">«No me cuadra»</div></div></div></div>
     </div>
     <div class="jfix" id="jfix">Con NetTime: <b>lo apunta en segundos y ve su neto al momento</b></div>
   </section>
 
-  
-<!-- 2 · LO QUE YA EXISTE -->
+  <!-- 2 · LO QUE YA EXISTE -->
   <section class="scene" id="s-comp" data-bg="#FBFAF7">
     <div class="head t" id="compHead">
       <p class="eyebrow">Lo que ya existe</p>
@@ -593,11 +570,11 @@ const pManolo=document.getElementById('pManolo');
 function applyPersona(st){ pManolo.classList.toggle('show', st>=1); }
 
 /* ---------- 1c · customer journey ---------- */
-const jcards=[...document.querySelectorAll('#jrow .jcard')], jarrows=[...document.querySelectorAll('#jrow .jarrow')], jfix=document.getElementById('jfix');
+const jrC=document.getElementById('jrC'), jrM=document.getElementById('jrM'), jfix=document.getElementById('jfix');
 function applyJourney(st){
-  jcards.forEach((c,k)=>c.classList.toggle('show', st>=k));
-  jarrows.forEach((a,k)=>a.classList.toggle('show', st>=k+1));
-  jfix.classList.toggle('show', st>=3);
+  jrC.classList.toggle('show', st>=0);
+  jrM.classList.toggle('show', st>=1);
+  jfix.classList.toggle('show', st>=2);
 }
 
 /* ---------- 2 · la pregunta ---------- */
@@ -677,7 +654,7 @@ const SCENES=[
   {id:'s-statement', steps:1, brand:false, apply:null},
   {id:'s-problema', steps:6, brand:true, apply:applyProblema},
   {id:'s-persona', steps:2, brand:true, apply:applyPersona},
-  {id:'s-journey', steps:4, brand:true, apply:applyJourney},
+  {id:'s-journey', steps:3, brand:true, apply:applyJourney},
   {id:'s-comp', steps:5, brand:true, apply:applyComp},
   {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
   {id:'s-smart', steps:6, brand:true, apply:applySmart},
