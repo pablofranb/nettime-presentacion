@@ -137,96 +137,6 @@ body.idle{cursor:none}
 .jfix b{color:var(--mint)}
 .jfix.show{opacity:1;transform:translate(-50%,0)}
 
-/* 2 · lo que ya existe: una pregunta y cuatro respuestas */
-.head{position:absolute;top:64px;left:0;right:0;text-align:center;transform-origin:50% 0}
-#compHead.big{transform:translateY(250px) scale(1.45)}
-.ask{display:inline-flex;flex-direction:column;align-items:flex-end;gap:10px;margin-top:24px}
-.ask-ctx{display:flex;align-items:center;gap:10px;font-size:22px;color:var(--muted);font-weight:500}
-.ask-b{background:var(--blue);color:#fff;font-size:54px;font-weight:600;letter-spacing:-.015em;padding:22px 42px;border-radius:44px 44px 12px 44px;box-shadow:0 24px 50px -24px rgba(47,111,219,.6)}
-.chat{position:absolute;top:338px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:20px}
-.row{width:1160px;display:flex;align-items:center;gap:26px;opacity:0;transform:translateY(30px)}
-.row.show{opacity:1;transform:none}
-.row.dim{opacity:.32}
-.row.hero{transform:scale(1.04)}
-.av{width:86px;height:86px;border-radius:50%;background:#fff;border:1.5px solid #E7E3DA;display:grid;place-items:center;color:var(--ink);flex:none}
-.who{font-size:20px;color:var(--muted);font-weight:500;margin:0 0 6px 8px}
-.bub{display:inline-flex;align-items:center;min-height:78px;background:#fff;border:1.5px solid #E7E3DA;border-radius:12px 36px 36px 36px;padding:14px 32px;font-size:36px;font-weight:600;letter-spacing:-.01em;box-shadow:0 16px 40px -28px rgba(20,32,26,.35);white-space:nowrap}
-.dots{display:none;gap:8px;padding:0 4px}
-.dots i{width:12px;height:12px;border-radius:50%;background:#B9B5AC;animation:blink 1s infinite}
-.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
-@keyframes blink{0%,80%,100%{opacity:.3;transform:none}40%{opacity:1;transform:translateY(-5px)}}
-.row.typing .dots{display:inline-flex}
-.row.typing .txt{display:none}
-.verdict{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:26px;font-weight:600;color:#C7353B;background:#FCE6E6;padding:12px 24px;border-radius:999px;opacity:0;transform:scale(.9);transition:opacity .4s ease,transform .4s var(--ease);white-space:nowrap}
-.row.said .verdict{opacity:1;transform:none}
-.row.nt .av{background:var(--night);color:var(--mint);border:2px solid var(--mint)}
-.row.nt .bub{background:var(--night);color:#fff;border:2px solid var(--mint);font-size:44px;min-height:96px;box-shadow:0 0 0 6px rgba(126,224,168,.14),0 30px 60px -24px rgba(31,157,107,.6)}
-.row.nt .bub b{color:var(--mint);margin:0 12px}
-.row.nt .verdict{color:var(--deep);background:#DDF4E6}
-
-/* 3 · cómo te ayuda: un móvil que cambia de pantalla */
-.steps{position:absolute;left:200px;top:560px;width:780px;transform:translateY(-50%)}
-.steps.big{transform:translate(400px,-50%)}
-.stp{padding:12px 0}
-.sw{font-size:128px;font-weight:700;letter-spacing:-.035em;line-height:1;color:#CFCBC2;transition:color .5s ease}
-.stp.on .sw{color:var(--ink)}
-.sd{font-size:30px;color:var(--muted);font-weight:500;margin-top:14px;height:40px;opacity:0;transform:translateY(-6px);transition:opacity .5s ease .15s,transform .5s var(--ease) .15s}
-.stp.on .sd{opacity:1;transform:none}
-.steps.big .stp .sd{opacity:0}
-.halo{position:absolute;left:1390px;top:540px;width:1000px;height:1000px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(126,224,168,.38),rgba(126,224,168,0));opacity:0;transition:opacity .9s ease;pointer-events:none}
-.halo.show{opacity:1}
-.bphone{position:absolute;left:1180px;top:100px;width:420px;height:880px;border-radius:66px;background:#14221C;border:2px solid #2E443A;padding:16px;box-shadow:0 50px 100px -30px rgba(16,32,26,.55);opacity:0;transform:translateX(90px)}
-.bphone.show{opacity:1;transform:none}
-.bscreen{position:relative;height:100%;border-radius:52px;background:#FAFAF7;overflow:hidden}
-.bscreen::before{content:"";position:absolute;top:16px;left:50%;width:112px;height:30px;border-radius:20px;background:#14221C;transform:translateX(-50%);z-index:4}
-.scr{position:absolute;inset:0;padding:84px 32px 34px;display:flex;flex-direction:column;gap:16px;opacity:0;transform:translateX(30px);transition:opacity .5s ease,transform .6s var(--ease)}
-.scr.on{opacity:1;transform:none}
-.scr h4{font-size:34px;font-weight:700;letter-spacing:-.02em}
-.scr .meta{font-size:20px;color:var(--muted);font-weight:500}
-.scr h4+.meta{margin-top:-10px}
-.field{background:#fff;border:1.5px solid #E7E3DA;border-radius:22px;padding:16px 22px;display:flex;flex-direction:column;gap:2px}
-.field span{font-size:20px;color:var(--muted);font-weight:500}
-.field b{font-size:44px;font-weight:700;letter-spacing:-.02em;min-height:54px;line-height:54px;white-space:nowrap}
-.field.neg b{color:var(--red)}
-.field.typing{border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,111,219,.12)}
-.field.typing b::after{content:"";display:inline-block;width:3px;height:40px;background:var(--blue);margin-left:4px;vertical-align:-5px;animation:caret 1s steps(1) infinite}
-@keyframes caret{50%{opacity:0}}
-.save{margin-top:auto;background:#E4E1DA;color:#8A8F8C;text-align:center;font-size:28px;font-weight:700;padding:22px;border-radius:22px;transition:background-color .4s ease,color .4s ease}
-.save.ready{background:var(--mint);color:var(--night);animation:pulse 1.4s ease-out 2}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(126,224,168,.75)}100%{box-shadow:0 0 0 22px rgba(126,224,168,0)}}
-.big-n{white-space:nowrap;font-size:84px;font-weight:700;color:var(--green);letter-spacing:-.035em;line-height:1}
-.big-n small{font-size:40px;font-weight:600}
-.hchip{align-self:flex-start;background:#ECEAE4;color:var(--muted);font-size:21px;font-weight:600;padding:8px 16px;border-radius:999px;white-space:nowrap}
-.hchip s{text-decoration-thickness:2px}
-.stack{display:flex;gap:4px;height:28px;margin-top:6px}
-.stack i{display:block;height:100%;width:0;border-radius:8px;transition:width .9s var(--ease) calc(var(--k) * 150ms + .5s)}
-.scr.on .stack i{width:var(--w)}
-.lines{display:flex;flex-direction:column}
-.ln{display:flex;align-items:center;gap:12px;font-size:23px;font-weight:500;padding:16px 4px;border-bottom:1.5px solid #ECE9E2;white-space:nowrap}
-.ln b{margin-left:auto;font-weight:700}
-.ln .dot{width:14px;height:14px;border-radius:50%;flex:none}
-.hz{display:flex;align-items:center;gap:14px;background:#F0ECFB;border-radius:18px;padding:16px;color:var(--purple);white-space:nowrap}
-.hz .t1{font-size:19px;font-weight:500;line-height:1.2}
-.hz b{margin-left:auto;font-size:30px;font-weight:700}
-.turno{margin-top:auto;display:flex;justify-content:space-between;white-space:nowrap;gap:10px;background:#fff;border:1.5px solid #E7E3DA;border-radius:18px;padding:16px 18px;font-size:19px;color:var(--muted);font-weight:500}
-.turno b{color:var(--ink);font-weight:700}
-.notif{position:absolute;top:64px;left:18px;right:18px;display:flex;align-items:center;gap:14px;background:#fff;border-radius:24px;padding:16px 18px;box-shadow:0 18px 40px -14px rgba(16,32,26,.35);opacity:0;transform:translateY(-170px);transition:transform .7s var(--ease),opacity .4s ease;z-index:3}
-.scr.on .notif{opacity:1;transform:none;transition-delay:1.8s}
-.nmark{width:48px;height:48px;border-radius:14px;background:var(--night);color:var(--mint);display:grid;place-items:center;flex:none}
-.nt1{font-size:16px;color:var(--muted);font-weight:500}
-.nt2{font-size:20px;font-weight:700;line-height:1.25}
-#scrC{padding-top:206px}
-.wbars{display:flex;align-items:flex-end;justify-content:space-between;height:400px;margin-top:10px;padding:0 4px}
-.wb{display:flex;flex-direction:column;align-items:center;gap:8px}
-.wv{font-size:19px;font-weight:700;color:var(--green);opacity:0;min-height:24px;transition:opacity .4s ease calc(var(--i) * 80ms + 1.4s)}
-.wbar{width:42px;height:0;border-radius:10px 10px 5px 5px;background:#B8AEE0;transition:height .9s var(--ease) calc(var(--i) * 80ms + .3s),background-color .5s ease}
-.scr.on .wbar{height:var(--h)}
-.scr.on .wb.g .wv{opacity:1}
-.scr.on .wb.g .wbar{background:#3DD68C;transition:height .9s var(--ease) calc(var(--i) * 80ms + .3s),background-color .5s ease 1.2s}
-.wd{font-size:18px;font-weight:600;color:var(--muted)}
-.legend{margin-top:auto;font-size:19px;color:var(--muted);font-weight:500;display:flex;align-items:center;gap:10px}
-.legend i{width:16px;height:16px;border-radius:5px;background:#3DD68C;flex:none}
-
 /* 4a · validación (visual) */
 .vq3{position:absolute;top:320px;left:0;right:0;display:flex;justify-content:center;gap:36px}
 .vbub{position:relative;width:520px;background:#fff;border-radius:34px;padding:34px 38px 30px;box-shadow:0 24px 60px -36px rgba(20,32,26,.45);display:flex;flex-direction:column;justify-content:space-between;gap:16px;opacity:0;transform:translateY(36px)}
@@ -396,60 +306,6 @@ body.idle{cursor:none}
     </div>
     <div class="jfix" id="jfix">Con NetTime: <b>lo apunta en segundos y ve su neto al momento</b></div>
     <p class="src-l">Fuente: entrevistas del equipo a taxistas de Madrid (Sprint 3)</p>
-  </section>
-
-  <!-- 2 · LO QUE YA EXISTE -->
-  <section class="scene" id="s-comp" data-bg="#FBFAF7">
-    <div class="head t" id="compHead">
-      <p class="eyebrow">Lo que ya existe</p>
-      <div class="ask">
-        <div class="ask-ctx num"><i data-icon="moon" data-size="22"></i>23:00 · 180 € en 11 horas</div>
-        <div class="ask-b">¿Cuánto gano de verdad?</div>
-      </div>
-    </div>
-    <div class="chat" id="chat"></div>
-  </section>
-
-  <!-- 3 · CÓMO TE AYUDA -->
-  <section class="scene" id="s-ayuda" data-bg="#F3F1EC">
-    <div class="glow"></div>
-    <p class="eyebrow top-eyebrow">Cómo te ayuda</p>
-    <div class="steps t" id="steps">
-      <div class="stp"><div class="sw">Apuntas.</div><div class="sd">Lo cobrado, lo gastado y las horas.</div></div>
-      <div class="stp"><div class="sw">Ves.</div><div class="sd">Lo que te queda limpio, al momento.</div></div>
-      <div class="stp"><div class="sw">Decides.</div><div class="sd">Tus turnos, a las horas que rinden.</div></div>
-    </div>
-    <div class="halo" id="halo"></div>
-    <div class="bphone t" id="bphone"><div class="bscreen">
-      <div class="scr" id="scrA">
-        <h4>Apunta la jornada</h4>
-        <div class="meta">Hoy · 23:00</div>
-        <div class="field"><span>Cobrado</span><b class="num" id="fA1"></b></div>
-        <div class="field neg"><span>Gasolina</span><b class="num" id="fA2"></b></div>
-        <div class="field"><span>Horas</span><b class="num" id="fA3"></b></div>
-        <div class="save" id="saveBtn">Guardar jornada</div>
-      </div>
-      <div class="scr" id="scrB">
-        <div class="meta">Te queda limpio</div>
-        <div class="big-n num"><span id="netNum">0,00</span><small> €/h</small></div>
-        <div class="hchip num">no <s>16,36 €/h</s> como parecía</div>
-        <div class="stack"><i style="--w:23.3%;--k:0;background:#E5484D"></i><i style="--w:7.8%;--k:1;background:#8E918F"></i><i style="--w:11.4%;--k:2;background:#7B5BD6"></i><i style="--w:57.5%;--k:3;background:#7EE0A8"></i></div>
-        <div class="lines num">
-          <div class="ln"><span class="dot" style="background:#E5484D"></span>Gasolina<b>−42,00 €</b></div>
-          <div class="ln"><span class="dot" style="background:#8E918F"></span>Cuota + seguro<b>−14,00 €</b></div>
-          <div class="ln"><span class="dot" style="background:#7B5BD6"></span>Reserva IRPF<b>−20,60 €</b></div>
-        </div>
-        <div class="hz num"><i data-icon="piggy-bank" data-size="34" data-sw="1.8"></i><div class="t1">Hacienda, aparte<br>esta semana</div><b>144 €</b></div>
-        <div class="turno num"><span>Jornada de hoy</span><span><b>11 h</b> · 180 € cobrados</span></div>
-      </div>
-      <div class="scr" id="scrC">
-        <div class="notif"><span class="nmark"><span data-mark="30"></span></span><div><div class="nt1">NetTime · ahora</div><div class="nt2">Tu mejor franja: las 22 h, con 13,5 €/h limpios.</div></div></div>
-        <h4>Tus mejores turnos</h4>
-        <div class="meta">€/h limpio por franja horaria</div>
-        <div class="wbars" id="wbars"></div>
-        <div class="legend"><i></i>Las franjas que más te rinden</div>
-      </div>
-    </div></div>
   </section>
 
   <!-- 4a · VALIDACIÓN -->
@@ -657,71 +513,6 @@ function applyJourney(st){
   jfix.classList.toggle('show', st>=2);
 }
 
-/* ---------- 2 · la pregunta ---------- */
-const ANSWERS=[
-  {who:'Libreta o Excel', icon:'notebook-pen', txt:'180 € ÷ 11 h = 16,36 €/h',      v:'Eso es lo facturado'},
-  {who:'App de facturas', icon:'receipt',      txt:'Factura emitida · 180 €',        v:'Solo ve facturas'},
-  {who:'Gestoría',        icon:'briefcase',    txt:'Te lo decimos en el trimestre',  v:'Llega tarde'},
-  {who:'NetTime', nt:true,                     txt:'Te quedan <b>9,40 €/h</b> limpios', v:'Al momento'}
-];
-const chat=document.getElementById('chat'), compHead=document.getElementById('compHead');
-ANSWERS.forEach(a=>{
-  const r=document.createElement('div'); r.className='row t'+(a.nt?' nt':'');
-  r.innerHTML=`<div class="av">${a.nt?mark(46):ic(a.icon,40,1.7)}</div>
-    <div><div class="who">${a.who}</div><div class="bub"><span class="dots"><i></i><i></i><i></i></span><span class="txt num">${a.txt}</span></div></div>
-    <div class="verdict">${ic(a.nt?'check':'x',24,2.6)}${a.v}</div>`;
-  chat.appendChild(r); a.el=r;
-});
-function applyComp(st,anim){
-  compHead.classList.toggle('big', st===0);
-  ANSWERS.forEach((a,k)=>{
-    const r=a.el, show=st>=k+1, was=r.classList.contains('show');
-    clearTimeout(r._t);
-    r.classList.toggle('show', show);
-    if(show && !was && anim && !RM){
-      r.classList.add('typing'); r.classList.remove('said');
-      r._t=setTimeout(()=>{ r.classList.remove('typing'); r.classList.add('said'); }, 1000);
-    } else if(show){ r.classList.remove('typing'); r.classList.add('said'); }
-    else { r.classList.remove('typing','said'); }
-    r.classList.toggle('dim',  st===4 && k<3);
-    r.classList.toggle('hero', st===4 && k===3);
-  });
-}
-
-/* ---------- 3 · el móvil ---------- */
-/* Franjas del vídeo: 11,8 · 10,4 · 13,5 €/h son las cifras que muestra; las otras tres alturas son aproximadas y no llevan número. */
-const SLOTS=[['6h',11.8,true],['10h',7.2],['14h',6.2],['18h',10.4,true],['22h',13.5,true],['2h',8.0]];
-document.getElementById('wbars').innerHTML = SLOTS.map(([d,v,g],i)=>
-  `<div class="wb${g?' g':''}" style="--i:${i}"><span class="wv num">${g?v.toFixed(1).replace('.',','):''}</span><div class="wbar" style="--h:${Math.round(v/13.5*300)}px"></div><span class="wd">${d}</span></div>`).join('');
-const stepsEl=document.getElementById('steps'), stps=[...stepsEl.querySelectorAll('.stp')],
-      bphone=document.getElementById('bphone'), halo=document.getElementById('halo'),
-      scrs=['scrA','scrB','scrC'].map(id=>document.getElementById(id)),
-      FIELDS=[[document.getElementById('fA1'),'180,00 €'],[document.getElementById('fA2'),'−42,00 €'],[document.getElementById('fA3'),'11 h']],
-      saveBtn=document.getElementById('saveBtn'), netNum=document.getElementById('netNum');
-let typeTimers=[];
-function fillFields(){ FIELDS.forEach(([el,txt])=>{ el.textContent=txt; el.parentElement.classList.remove('typing'); }); saveBtn.classList.add('ready'); }
-function typeSeq(){
-  FIELDS.forEach(([el])=>el.textContent=''); saveBtn.classList.remove('ready');
-  let t=600;
-  FIELDS.forEach(([el,txt])=>{
-    const f=el.parentElement;
-    typeTimers.push(setTimeout(()=>f.classList.add('typing'),t));
-    [...txt].forEach((ch,i)=>{ t+=95; typeTimers.push(setTimeout(()=>{ el.textContent=txt.slice(0,i+1); },t)); });
-    t+=300; typeTimers.push(setTimeout(()=>f.classList.remove('typing'),t)); t+=120;
-  });
-  typeTimers.push(setTimeout(()=>saveBtn.classList.add('ready'),t+150));
-}
-function applyAyuda(st,anim){
-  stepsEl.classList.toggle('big', st===0);
-  stps.forEach((s,k)=>s.classList.toggle('on', st===0 || st===k+1));
-  bphone.classList.toggle('show', st>=1); halo.classList.toggle('show', st>=1);
-  const wasOn=scrs.map(s=>s.classList.contains('on'));
-  scrs.forEach((s,k)=>s.classList.toggle('on', st===k+1));
-  typeTimers.forEach(clearTimeout); typeTimers=[];
-  if(st===1){ if(anim && !RM && !wasOn[0]) typeSeq(); else fillFields(); }
-  if(st===2 && !wasOn[1]) count(netNum, 9.40, {anim, from:0, dec:2, dur:1300, delay:450});
-}
-
 /* ---------- 4a · validación ---------- */
 const vbubs=[...document.querySelectorAll('#v1 .vbub')], v2=document.getElementById('v2');
 function applyValid(st){ vbubs.forEach(b=>b.classList.toggle('show', st>=0)); v2.classList.toggle('show', st>=0); }
@@ -743,8 +534,6 @@ const SCENES=[
   {id:'s-problema', steps:6, brand:true, apply:applyProblema},
   {id:'s-persona', steps:2, brand:true, apply:applyPersona},
   {id:'s-journey', steps:3, brand:true, apply:applyJourney},
-  {id:'s-comp', steps:5, brand:true, apply:applyComp},
-  {id:'s-ayuda', steps:4, brand:true, apply:applyAyuda},
   {id:'s-valid', steps:1, brand:true, apply:applyValid},
   {id:'s-next', steps:3, brand:true, apply:applyNext},
   {id:'s-smart', steps:6, brand:true, apply:applySmart},
@@ -771,7 +560,7 @@ function go(i){
 const next=()=>go(cur+1), prev=()=>go(cur-1);
 
 hydrate();
-applyProblema(0,false); applyJourney(0); applyComp(0,false); applyAyuda(0,false); applyValid(0); applyNext(0); applySmart(0);
+applyProblema(0,false); applyJourney(0); applyValid(0); applyNext(0); applySmart(0);
 
 /* escala al tamaño de pantalla */
 const stage=document.getElementById('stage');
