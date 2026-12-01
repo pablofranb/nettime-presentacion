@@ -20,6 +20,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 
 - **Cierre · Lo que hemos aprendido:** tres aprendizajes con su consecuencia (los findes rinden más → semáforo, Sprint 3; se le olvidó la cuota de la emisora → avisos de gastos, Sprint 4; registrar la jornada de asalariados → versión para jefes, Sprint 4) y el compromiso para el examen.
 - **Anexo del equipo** (de la copia en Google Slides de Alejandro): objetivos del Sprint 3 con su estado, bloqueos e impedimentos, Start/Stop/Continue individual y de equipo, objetivos del Sprint 4 y enlaces.
+- **Anexo · El equipo:** foto de los cinco con su rol (img/equipo.jpg); también está en la OnePage, antes de las fotos individuales.
 - **Anexo de respaldo:** «Cada cita, en su minuto» (cada cita con su audio y minuto) y «Las dos entrevistas» (la ficha de la hoja de cada entrevistado, con las valoraciones 1-5 en puntos).
 - **Criterio SMART unificado:** menos de 1 minuto (la hoja de entrevistas ya cuenta ≤ 60 s y sin ayuda).
 
