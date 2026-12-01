@@ -12,7 +12,6 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Validación:** tres citas literales con su contexto («Estaría muy bien… registrarle cuando entra a trabajar y cuando sale», «Yo lo veo fácil», «Cada vez que hago un servicio lo apunto»), con una nota de voz y los dos perfiles entrevistados.
 - **Próximos pasos (Sprint 4):** versión para jefes con asalariados, tarjeta vinculada para importar gastos, avisos cuando falta un gasto habitual y explorar la conexión con PideTaxi (app de ARTE) para que las carreras se sumen solas, idea de un taxista entrevistado.
 - Quitadas del Sprint 2: el chat «¿Cuánto gano de verdad?» (lo sustituirá la tabla de competencia) y el móvil simulado «Apuntas. Ves. Decides.» (lo sustituye la demo en vivo).
-- **Índice** (después de la portada): presentación (1-8) y anexo (A-H); cada línea es un enlace que salta a esa diapositiva.
 - **Problem statement:** dato oficial de 15.812 licencias de taxi en el Área de Prestación Conjunta de Madrid (BOCM, 3 de diciembre de 2025).
 - **Competencia:** tabla ✗/✓ con Excel o libreta, Declarando / Cuéntica (juntos), Holded y Gridwise frente a NetTime, en dos pasos (primero los demás, luego entra NetTime). Fuentes: webs de Declarando y Gridwise, App Store y la reseña de Cuéntica en MakerStack (noviembre de 2026).
 - **Demo en vivo:** diapositiva de paso con los tres momentos de la demo, el botón y un QR a la app del Sprint 3 (https://pablofranb.github.io/nettime-demo-s3/). El cierre apunta ahora a la misma app.
@@ -20,7 +19,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART reformulado con las entrevistas: taxistas de Madrid con licencia propia; menos de 1 minuto por jornada (Antonio tardó unos 2,5 en la prueba) y 4 de cada 5 jornadas registradas; hoy estiman su neto en 20-30 €/h a ojo («Esa cuenta no la hago»); piloto de 8 semanas antes del 31 de mayo de 2027.
 
 - **Cierre · Lo que hemos aprendido:** tres aprendizajes con su consecuencia (los findes rinden más → semáforo, Sprint 3; se le olvidó la cuota de la emisora → avisos de gastos, Sprint 4; registrar la jornada de asalariados → versión para jefes, Sprint 4) y el compromiso para el examen.
-- **Índice del anexo:** justo después de «Para preguntas», con enlaces a las 11 diapositivas del anexo (A-K).
+- **Índice** (solo en el anexo, después de «Para preguntas»): presentación (1-8) y anexo (A-O); cada línea salta a esa diapositiva.
 - **Anexo del equipo** (de la copia en Google Slides de Alejandro): objetivos del Sprint 3 con su estado, bloqueos e impedimentos, Start/Stop/Continue individual y de equipo, objetivos del Sprint 4 y enlaces.
 - **Anexo · El equipo:** foto de los cinco con su rol (img/equipo.jpg); también está en la OnePage, antes de las fotos individuales.
 - **Anexo · Herramientas de IA:** Claude (la app y la presentación) y CapCut (vídeo de la demo).
