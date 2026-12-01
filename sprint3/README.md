@@ -13,6 +13,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Próximos pasos (Sprint 4):** versión para jefes con asalariados, tarjeta vinculada para importar gastos, avisos cuando falta un gasto habitual y explorar la conexión con PideTaxi (app de ARTE) para que las carreras se sumen solas, idea de un taxista entrevistado.
 - Quitadas del Sprint 2: el chat «¿Cuánto gano de verdad?» (lo sustituirá la tabla de competencia) y el móvil simulado «Apuntas. Ves. Decides.» (lo sustituye la demo en vivo).
 - **Índice** (después de la portada): presentación (1-8) y anexo (A-H); cada línea es un enlace que salta a esa diapositiva.
+- **Problem statement:** dato oficial de 15.812 licencias de taxi en el Área de Prestación Conjunta de Madrid (BOCM, 3 de diciembre de 2025).
 - **Competencia:** tabla ✗/✓ con Excel o libreta, Declarando / Cuéntica (juntos), Holded y Gridwise frente a NetTime, en dos pasos (primero los demás, luego entra NetTime). Fuentes: webs de Declarando y Gridwise, App Store y la reseña de Cuéntica en MakerStack (noviembre de 2026).
 - **Demo en vivo:** diapositiva de paso con los tres momentos de la demo, el botón y un QR a la app del Sprint 3 (https://pablofranb.github.io/nettime-demo-s3/). El cierre apunta ahora a la misma app.
 - **Vídeo de reserva:** el botón «Ver el vídeo» de la diapositiva de la demo (o la tecla **V**) abre el vídeo `video/demo.mp4` a pantalla completa (Esc o V para salir). Si el archivo no está, avisa en pantalla.

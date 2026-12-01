@@ -61,9 +61,12 @@ body.idle{cursor:none}
 #s-statement .shade{position:absolute;top:0;right:0;width:860px;height:1080px;background:linear-gradient(90deg,var(--night) 0%,rgba(16,32,26,.55) 22%,rgba(16,32,26,0) 50%),linear-gradient(0deg,rgba(16,32,26,.55) 0%,rgba(16,32,26,0) 25%)}
 .src-l{position:absolute;left:140px;bottom:40px;font-size:20px;color:var(--muted);font-weight:500;letter-spacing:.01em}
 .credit{position:absolute;right:40px;bottom:30px;font-size:18px;color:rgba(255,255,255,.75);font-weight:500}
-.ps{position:absolute;left:140px;top:290px;width:1000px;color:#fff}
+.ps{position:absolute;left:140px;top:200px;width:1000px;color:#fff}
+.pstat{display:flex;align-items:baseline;gap:22px;margin-top:22px}
+.pstat b{font-size:150px;font-weight:700;letter-spacing:-.045em;line-height:1;color:var(--mint)}
+.pstat span{font-size:36px;font-weight:600;color:rgba(255,255,255,.8);max-width:300px;line-height:1.15}
 .ps .eyebrow{color:var(--mint)}
-.ps h1{font-size:96px;font-weight:700;letter-spacing:-.03em;line-height:1.06;margin-top:26px;text-wrap:balance}
+.ps h1{font-size:76px;font-weight:700;letter-spacing:-.03em;line-height:1.08;margin-top:34px;text-wrap:balance}
 .ps h1 em{font-style:normal;color:var(--mint)}
 .src{position:absolute;left:140px;bottom:52px;font-size:20px;color:rgba(255,255,255,.6);font-weight:500;letter-spacing:.01em}
 
@@ -400,9 +403,10 @@ body.idle{cursor:none}
     <div class="shade"></div>
     <div class="ps">
       <p class="eyebrow">El problema</p>
+      <p class="pstat"><b>15.812</b><span>licencias de taxi en Madrid</span></p>
       <h1>Ninguno de los taxistas que entrevistamos sabía <em>cuánto gana limpio por hora.</em></h1>
     </div>
-    <p class="src">Fuente: entrevistas del equipo a taxistas de Madrid (Sprint 3)</p>
+    <p class="src">Fuentes: BOCM, 3 de diciembre de 2025 (licencias del Área de Prestación Conjunta de Madrid) · entrevistas del equipo (Sprint 3)</p>
     <p class="credit">Foto: Jack White / Unsplash</p>
   </section>
 
