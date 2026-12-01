@@ -352,6 +352,10 @@ body.idle{cursor:none}
 .iacard .k{font-size:17px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);margin-top:8px}
 .iacard p{font-size:30px;font-weight:500;line-height:1.35;margin-top:22px}
 
+/* anexo · imágenes del equipo */
+.aimg{position:absolute;top:262px;left:50%;transform:translateX(-50%);width:1560px;background:#fff;border:1.5px solid #ECE9E2;border-radius:30px;padding:26px;box-shadow:0 30px 70px -44px rgba(20,32,26,.45)}
+.aimg img{display:block;width:100%;height:auto}
+
 /* cierre */
 #s-close .center-logo{top:150px;color:#fff;gap:30px}
 #s-close .tagline{color:var(--mint)}
@@ -394,7 +398,7 @@ body.idle{cursor:none}
   <section class="scene" id="s-index" data-bg="#F3F1EC">
     <div class="glow"></div>
     <div class="head-fixed"><p class="eyebrow">NetTime · Sprint 3</p><h1>Índice</h1></div>
-    <div class="idx"><div class="col pr"><h3>Presentación</h3><a href="#" data-go="s-statement"><i>1</i><span>El problema</span></a><a href="#" data-go="s-persona"><i>2</i><span>Quién lo sufre</span></a><a href="#" data-go="s-journey"><i>3</i><span>Dónde le duele</span></a><a href="#" data-go="s-comp"><i>4</i><span>Competencia</span></a><a href="#" data-go="s-demo"><i>5</i><span>Demo en vivo</span></a><a href="#" data-go="s-valid"><i>6</i><span>La prueba</span></a><a href="#" data-go="s-learn"><i>7</i><span>Lo aprendido y Sprint 4</span></a><a href="#" data-go="s-close"><i>8</i><span>Cierre</span></a></div><div class="col an"><h3>Anexo</h3><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-links"><i>J</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>K</i><span>El equipo</span></a></div></div>
+    <div class="idx" style="grid-template-columns:1fr 1fr 1fr;width:1680px;gap:40px"><div class="col pr"><h3>Presentación</h3><a href="#" data-go="s-statement"><i>1</i><span>El problema</span></a><a href="#" data-go="s-persona"><i>2</i><span>Quién lo sufre</span></a><a href="#" data-go="s-journey"><i>3</i><span>Dónde le duele</span></a><a href="#" data-go="s-comp"><i>4</i><span>Competencia</span></a><a href="#" data-go="s-demo"><i>5</i><span>Demo en vivo</span></a><a href="#" data-go="s-valid"><i>6</i><span>La prueba</span></a><a href="#" data-go="s-learn"><i>7</i><span>Lo aprendido y Sprint 4</span></a><a href="#" data-go="s-close"><i>8</i><span>Cierre</span></a></div><div class="col an"><h3>Anexo</h3><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a></div><div class="col an"><h3>&nbsp;</h3><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-entorno"><i>J</i><span>Análisis del entorno</span></a><a href="#" data-go="s-dafo"><i>K</i><span>DAFO</span></a><a href="#" data-go="s-stake"><i>L</i><span>Mapa de stakeholders</span></a><a href="#" data-go="s-mercado"><i>M</i><span>Tamaño de mercado</span></a><a href="#" data-go="s-links"><i>N</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>O</i><span>El equipo</span></a></div></div>
   </section>
 
   <!-- 0 · PROBLEM STATEMENT -->
@@ -574,7 +578,7 @@ body.idle{cursor:none}
   <section class="scene" id="s-aindex" data-bg="#F3F1EC">
     <div class="glow"></div>
     <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Índice del anexo</h1></div>
-    <div class="idx" style="top:300px"><div class="col pr"><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a></div><div class="col pr"><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-links"><i>J</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>K</i><span>El equipo</span></a></div></div>
+    <div class="idx" style="top:290px"><div class="col pr"><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a></div><div class="col pr"><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-entorno"><i>J</i><span>Análisis del entorno</span></a><a href="#" data-go="s-dafo"><i>K</i><span>DAFO</span></a><a href="#" data-go="s-stake"><i>L</i><span>Mapa de stakeholders</span></a><a href="#" data-go="s-mercado"><i>M</i><span>Tamaño de mercado</span></a><a href="#" data-go="s-links"><i>N</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>O</i><span>El equipo</span></a></div></div>
   </section>
 
 
@@ -678,6 +682,35 @@ body.idle{cursor:none}
     <div class="cli"><div class="c"><div class="h"><i>1</i>Perfil</div><ul><li>Conduce el taxi de su padre, que es el titular</li><li>Tardes entre semana y findes largos</li><li>Unas 53 h a la semana</li></ul></div><div class="c"><div class="h"><i>2</i>Necesidades</div><ul><li>Saber cuánto le queda cada día</li><li>Apuntar cada servicio</li><li>Saber qué días rinden más</li></ul></div><div class="c"><div class="h"><i>3</i>Problemas</div><ul><li>Solo tiene <q>cierta idea</q>: 25-30 €/h</li><li>Lo calcula a mano: la mitad de lo facturado menos la gasolina</li><li>No aparta impuestos: lo lleva la gestoría del padre</li></ul></div><div class="c"><div class="h"><i>4</i>Alternativas</div><ul><li>Apunta cada servicio a mano</li><li>La gestoría de su padre</li></ul></div><div class="c v"><div class="h"><i>5</i>Validación</div><ul><li>Lo apuntaría cada día si es rápido: <q>Sí, sin problema</q></li><li><q>Fines de semana, 100 %</q>: lo que enseña el semáforo</li><li>Aún no ha probado la demo</li></ul></div></div>
     <p class="src-l">Fuente: grabación de la entrevista (minutos en «Cada cita, en su minuto»)</p>
   </section>
+
+  <!-- ANEXO · ANÁLISIS DEL ENTORNO -->
+  <section class="scene" id="s-entorno" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Análisis del entorno</h1></div>
+    <figure class="aimg"><img src="img/anexo-entorno.jpg" alt="Mapa del entorno de NetTime: legal, económico, social, tecnológico y mercado"></figure>
+  </section>
+
+  <!-- ANEXO · DAFO -->
+  <section class="scene" id="s-dafo" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>DAFO</h1></div>
+    <figure class="aimg"><img src="img/anexo-dafo.jpg" alt="Análisis DAFO de NetTime: fortalezas, debilidades, oportunidades y amenazas"></figure>
+  </section>
+
+  <!-- ANEXO · MAPA DE STAKEHOLDERS -->
+  <section class="scene" id="s-stake" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Mapa de stakeholders</h1></div>
+    <figure class="aimg"><img src="img/anexo-stakeholders.jpg" alt="Mapa de stakeholders de NetTime según poder e interés"></figure>
+  </section>
+
+  <!-- ANEXO · TAMAÑO DE MERCADO -->
+  <section class="scene" id="s-mercado" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Tamaño de mercado</h1></div>
+    <figure class="aimg"><img src="img/anexo-mercado.jpg" alt="TAM, SAM y SOM de NetTime"></figure>
+  </section>
+
 
 
   <!-- ANEXO · ENLACES -->
@@ -903,6 +936,11 @@ const SCENES=[
   {id:'s-citas', steps:1, brand:true, apply:null},
   {id:'s-cli1', steps:1, brand:true, apply:null},
   {id:'s-cli2', steps:1, brand:true, apply:null},
+  {id:'s-entorno', steps:1, brand:true, apply:null},
+  {id:'s-dafo', steps:1, brand:true, apply:null},
+  {id:'s-stake', steps:1, brand:true, apply:null},
+  {id:'s-mercado', steps:1, brand:true, apply:null},
+
   {id:'s-links', steps:1, brand:true, apply:null},
   {id:'s-team', steps:1, brand:true, apply:null}
 ];

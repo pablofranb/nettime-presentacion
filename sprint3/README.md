@@ -25,6 +25,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Anexo · El equipo:** foto de los cinco con su rol (img/equipo.jpg); también está en la OnePage, antes de las fotos individuales.
 - **Anexo · Herramientas de IA:** Claude (la app y la presentación) y CapCut (vídeo de la demo).
 - **Anexo · Clientes:** una diapositiva por entrevistado con perfil, necesidades, problemas, alternativas y validación (sustituye a «Las dos entrevistas»).
+- **Anexo · Análisis:** entorno, DAFO, mapa de stakeholders y tamaño de mercado (TAM/SAM/SOM), como imágenes del equipo (img/anexo-*.jpg).
 - **Anexo de respaldo:** «Cada cita, en su minuto» (cada cita con su audio y minuto) y «Las dos entrevistas» (la ficha de la hoja de cada entrevistado, con las valoraciones 1-5 en puntos).
 - **Criterio SMART unificado:** menos de 1 minuto (la hoja de entrevistas ya cuenta ≤ 60 s y sin ayuda).
 
