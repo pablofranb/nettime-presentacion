@@ -321,13 +321,33 @@ body.idle{cursor:none}
 .idx a i{font-style:normal;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:21px;font-weight:800;background:#DDF4E6;color:var(--deep);flex:none}
 .idx .an a i{background:#ECEAE4;color:var(--muted)}
 .idx a span{font-size:30px;font-weight:600;letter-spacing:-.01em}
-.idx .an a span{font-size:26px;font-weight:500}
+.idx .an a span{font-size:24px;font-weight:500}
+.idx .an a{padding:8px 18px}
+.idx .an a i{width:40px;height:40px;font-size:18px}
 
 /* anexo · equipo */
 .teamph{position:absolute;top:262px;left:50%;transform:translateX(-50%);width:1120px;border-radius:30px;overflow:hidden;box-shadow:0 40px 80px -46px rgba(16,32,26,.55)}
 .teamph img{display:block;width:100%;height:auto}
 .teamroles{position:absolute;top:968px;left:0;right:0;display:flex;justify-content:center;gap:34px;font-size:20px;color:var(--muted);font-weight:500}
 .teamroles b{color:var(--ink);font-weight:700}
+
+/* anexo · clientes y IA */
+.cli{position:absolute;top:318px;left:80px;right:80px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.cli .c{min-height:600px;background:#fff;border:1.5px solid #ECE9E2;border-radius:26px;padding:28px 24px 28px;box-shadow:0 24px 60px -44px rgba(20,32,26,.4)}
+.cli .c .h{display:flex;align-items:center;gap:12px;font-size:17px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--deep)}
+.cli .c .h i{font-style:normal;width:36px;height:36px;border-radius:50%;background:#DDF4E6;display:grid;place-items:center;font-size:17px}
+.cli ul{margin:22px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:18px}
+.cli li{font-size:25px;line-height:1.32;font-weight:500;padding-left:16px;position:relative}
+.cli li::before{content:'';position:absolute;left:0;top:13px;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.cli li q{font-weight:700;quotes:'«' '»'}
+.cli .c.v{background:#DDF4E6;border-color:#DDF4E6}
+.cli .c.v .h i{background:#fff}
+.clisub{position:absolute;top:252px;left:0;right:0;text-align:center;font-size:24px;color:var(--muted);font-weight:500}
+.iarow{position:absolute;top:320px;left:50%;transform:translateX(-50%);width:1400px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.iacard{background:#fff;border:1.5px solid #ECE9E2;border-radius:32px;padding:40px 44px;box-shadow:0 26px 60px -42px rgba(20,32,26,.4)}
+.iacard b{display:block;font-size:52px;font-weight:700;letter-spacing:-.03em}
+.iacard .k{font-size:17px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--deep);margin-top:8px}
+.iacard p{font-size:30px;font-weight:500;line-height:1.35;margin-top:22px}
 
 /* cierre */
 #s-close .center-logo{top:150px;color:#fff;gap:30px}
@@ -371,7 +391,7 @@ body.idle{cursor:none}
   <section class="scene" id="s-index" data-bg="#F3F1EC">
     <div class="glow"></div>
     <div class="head-fixed"><p class="eyebrow">NetTime · Sprint 3</p><h1>Índice</h1></div>
-    <div class="idx"><div class="col pr"><h3>Presentación</h3><a href="#" data-go="s-statement"><i>1</i><span>El problema</span></a><a href="#" data-go="s-persona"><i>2</i><span>Quién lo sufre</span></a><a href="#" data-go="s-journey"><i>3</i><span>Dónde le duele</span></a><a href="#" data-go="s-comp"><i>4</i><span>Competencia</span></a><a href="#" data-go="s-demo"><i>5</i><span>Demo en vivo</span></a><a href="#" data-go="s-valid"><i>6</i><span>La prueba</span></a><a href="#" data-go="s-learn"><i>7</i><span>Lo aprendido y Sprint 4</span></a><a href="#" data-go="s-close"><i>8</i><span>Cierre</span></a></div><div class="col an"><h3>Anexo</h3><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-citas"><i>F</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-fichas"><i>G</i><span>Las dos entrevistas</span></a><a href="#" data-go="s-links"><i>H</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>I</i><span>El equipo</span></a></div></div>
+    <div class="idx"><div class="col pr"><h3>Presentación</h3><a href="#" data-go="s-statement"><i>1</i><span>El problema</span></a><a href="#" data-go="s-persona"><i>2</i><span>Quién lo sufre</span></a><a href="#" data-go="s-journey"><i>3</i><span>Dónde le duele</span></a><a href="#" data-go="s-comp"><i>4</i><span>Competencia</span></a><a href="#" data-go="s-demo"><i>5</i><span>Demo en vivo</span></a><a href="#" data-go="s-valid"><i>6</i><span>La prueba</span></a><a href="#" data-go="s-learn"><i>7</i><span>Lo aprendido y Sprint 4</span></a><a href="#" data-go="s-close"><i>8</i><span>Cierre</span></a></div><div class="col an"><h3>Anexo</h3><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-links"><i>J</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>K</i><span>El equipo</span></a></div></div>
   </section>
 
   <!-- 0 · PROBLEM STATEMENT -->
@@ -611,6 +631,17 @@ body.idle{cursor:none}
     </div>
   </section>
 
+  <!-- ANEXO · HERRAMIENTAS DE IA -->
+  <section class="scene" id="s-ia" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Herramientas de IA</h1></div>
+    <div class="iarow">
+      <div class="iacard"><b>Claude</b><div class="k">Anthropic</div><p>Programar la app: plantilla de gastos, jornadas, semáforo de días y horarios y tutorial. También nos ayudó a montar esta presentación.</p></div>
+      <div class="iacard"><b>CapCut</b><div class="k">Edición de vídeo</div><p>Hacer el vídeo de la demo: montar la grabación de pantalla con nuestra voz.</p></div>
+    </div>
+  </section>
+
+
   <!-- ANEXO · CITAS Y MINUTOS -->
   <section class="scene" id="s-citas" data-bg="#F3F1EC">
     <div class="glow"></div>
@@ -619,14 +650,23 @@ body.idle{cursor:none}
     <p class="src-l">Fuente: grabaciones de las entrevistas del equipo (20 y 29 de noviembre de 2026)</p>
   </section>
 
-  <!-- ANEXO · FICHAS DE LAS ENTREVISTAS -->
-  <section class="scene" id="s-fichas" data-bg="#F3F1EC">
+  <!-- ANEXO · CLIENTES -->
+  <section class="scene" id="s-cli1" data-bg="#F3F1EC">
     <div class="glow"></div>
-    <div class="head-fixed"><p class="eyebrow">Anexo · Respaldo</p><h1>Las dos entrevistas</h1></div>
-    <div class="fichas"><div class="ficha"><div class="fhead"><b>Taxista veterano</b><span>Audio del 20/11 · 27 min</span></div><div class="fkv"><div><small>Licencia</small><strong>Propia</strong></div><div><small>Horas/sem.</small><strong>~50</strong></div><div><small>Cree ganar</small><strong>25 €/h</strong></div><div><small>Probó la demo</small><strong>Con ayuda</strong></div></div><div class="fneeds"><span></span><span class="t">Importancia</span><span class="t">Satisfacción hoy</span><span class="n">Ganar limpio</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><span class="n">Apuntar gastos</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><span class="n">Horas y zonas</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><span class="n">Combustible</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Papeles y gestoría</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div><div class="ficha"><div class="fhead"><b>Conductor colaborador</b><span>Audio del 29/11 · 5 min</span></div><div class="fkv"><div><small>Licencia</small><strong>Del padre</strong></div><div><small>Horas/sem.</small><strong>~53</strong></div><div><small>Cree ganar</small><strong>25-30 €/h</strong></div><div><small>Probó la demo</small><strong>No</strong></div></div><div class="fneeds"><span></span><span class="t">Importancia</span><span class="t">Satisfacción hoy</span><span class="n">Ganar limpio</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Apuntar gastos</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Horas y zonas</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Combustible</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="n">Papeles y gestoría</span><div class="dots imp"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><div class="dots sat"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div></div></div>
-    <p class="fnote">Valoraciones de 1 a 5 puestas por el equipo a partir de lo que dijo cada uno</p>
-    <p class="src-l">Fuente: hoja de entrevistas del equipo (Sprint 3)</p>
+    <div class="head-fixed"><p class="eyebrow">Anexo · Entrevista</p><h1 style="font-size:84px">Cliente 1 · Taxista veterano</h1></div>
+    <p class="clisub">Entrevista del 20 de noviembre de 2026 · 27 min</p>
+    <div class="cli"><div class="c"><div class="h"><i>1</i>Perfil</div><ul><li>Taxista titular en Madrid, licencia propia</li><li>Muchos años de oficio</li><li>Unas 50 h a la semana</li><li>Emisora PideTaxi; impuestos por módulos con gestoría</li></ul></div><div class="c"><div class="h"><i>2</i>Necesidades</div><ul><li>Llevar las cuentas del día</li><li>Controlar gastos fijos: emisora, combustible…</li><li>Saber qué le queda de verdad</li></ul></div><div class="c"><div class="h"><i>3</i>Problemas</div><ul><li>Lo calcula «por encima»: 20-25 €/h</li><li><q>Esa cuenta no la hago</q></li><li>Se le olvida algún gasto fijo</li><li>Dudas con el IVA</li></ul></div><div class="c"><div class="h"><i>4</i>Alternativas</div><ul><li>Bolígrafo y papel</li><li>La gestoría, cada trimestre</li><li>La app de PideTaxi, con sus carreras</li></ul></div><div class="c v"><div class="h"><i>5</i>Validación</div><ul><li>Probó la demo: <q>Yo lo veo fácil</q></li><li>Tardó unos 2,5 min, con ayuda</li><li>Pidió registrar a sus asalariados: <q>Estaría muy bien</q></li></ul></div></div>
+    <p class="src-l">Fuente: grabación de la entrevista (minutos en «Cada cita, en su minuto»)</p>
   </section>
+
+  <section class="scene" id="s-cli2" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo · Entrevista</p><h1 style="font-size:84px">Cliente 2 · Conductor colaborador</h1></div>
+    <p class="clisub">Entrevista del 29 de noviembre de 2026 · 5 min</p>
+    <div class="cli"><div class="c"><div class="h"><i>1</i>Perfil</div><ul><li>Conduce el taxi de su padre, que es el titular</li><li>Tardes entre semana y findes largos</li><li>Unas 53 h a la semana</li></ul></div><div class="c"><div class="h"><i>2</i>Necesidades</div><ul><li>Saber cuánto le queda cada día</li><li>Apuntar cada servicio</li><li>Saber qué días rinden más</li></ul></div><div class="c"><div class="h"><i>3</i>Problemas</div><ul><li>Solo tiene <q>cierta idea</q>: 25-30 €/h</li><li>Lo calcula a mano: la mitad de lo facturado menos la gasolina</li><li>No aparta impuestos: lo lleva la gestoría del padre</li></ul></div><div class="c"><div class="h"><i>4</i>Alternativas</div><ul><li>Apunta cada servicio a mano</li><li>La gestoría de su padre</li></ul></div><div class="c v"><div class="h"><i>5</i>Validación</div><ul><li>Lo apuntaría cada día si es rápido: <q>Sí, sin problema</q></li><li><q>Fines de semana, 100 %</q>: lo que enseña el semáforo</li><li>Aún no ha probado la demo</li></ul></div></div>
+    <p class="src-l">Fuente: grabación de la entrevista (minutos en «Cada cita, en su minuto»)</p>
+  </section>
+
 
   <!-- ANEXO · ENLACES -->
   <section class="scene" id="s-links" data-bg="#F3F1EC">
@@ -846,8 +886,10 @@ const SCENES=[
   {id:'s-ssci', steps:1, brand:true, apply:null},
   {id:'s-ssce', steps:1, brand:true, apply:null},
   {id:'s-obj4', steps:1, brand:true, apply:null},
+  {id:'s-ia', steps:1, brand:true, apply:null},
   {id:'s-citas', steps:1, brand:true, apply:null},
-  {id:'s-fichas', steps:1, brand:true, apply:null},
+  {id:'s-cli1', steps:1, brand:true, apply:null},
+  {id:'s-cli2', steps:1, brand:true, apply:null},
   {id:'s-links', steps:1, brand:true, apply:null},
   {id:'s-team', steps:1, brand:true, apply:null}
 ];
