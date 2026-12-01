@@ -20,6 +20,7 @@ Copia de trabajo de la presentación para el Sprint 3. La versión del Sprint 2 
 - **Anexo** (después del cierre, para el turno de preguntas): objetivo SMART reformulado con las entrevistas: taxistas de Madrid con licencia propia; menos de 1 minuto por jornada (Antonio tardó unos 2,5 en la prueba) y 4 de cada 5 jornadas registradas; hoy estiman su neto en 20-30 €/h a ojo («Esa cuenta no la hago»); piloto de 8 semanas antes del 31 de mayo de 2027.
 
 - **Cierre · Lo que hemos aprendido:** tres aprendizajes con su consecuencia (los findes rinden más → semáforo, Sprint 3; se le olvidó la cuota de la emisora → avisos de gastos, Sprint 4; registrar la jornada de asalariados → versión para jefes, Sprint 4) y el compromiso para el examen.
+- **Índice del anexo:** justo después de «Para preguntas», con enlaces a las 11 diapositivas del anexo (A-K).
 - **Anexo del equipo** (de la copia en Google Slides de Alejandro): objetivos del Sprint 3 con su estado, bloqueos e impedimentos, Start/Stop/Continue individual y de equipo, objetivos del Sprint 4 y enlaces.
 - **Anexo · El equipo:** foto de los cinco con su rol (img/equipo.jpg); también está en la OnePage, antes de las fotos individuales.
 - **Anexo · Herramientas de IA:** Claude (la app y la presentación) y CapCut (vídeo de la demo).

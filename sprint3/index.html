@@ -570,6 +570,14 @@ body.idle{cursor:none}
     <div class="annex"><p class="eyebrow">Anexo</p><h1>Para preguntas</h1><p>Material de apoyo</p></div>
   </section>
 
+  <!-- ANEXO · ÍNDICE -->
+  <section class="scene" id="s-aindex" data-bg="#F3F1EC">
+    <div class="glow"></div>
+    <div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Índice del anexo</h1></div>
+    <div class="idx" style="top:300px"><div class="col pr"><a href="#" data-go="s-obj3"><i>A</i><span>Objetivos del Sprint 3</span></a><a href="#" data-go="s-smart"><i>B</i><span>Objetivo SMART</span></a><a href="#" data-go="s-bloq"><i>C</i><span>Bloqueos e impedimentos</span></a><a href="#" data-go="s-ssci"><i>D</i><span>Start, Stop, Continue</span></a><a href="#" data-go="s-obj4"><i>E</i><span>Objetivos del Sprint 4</span></a><a href="#" data-go="s-ia"><i>F</i><span>Herramientas de IA</span></a></div><div class="col pr"><a href="#" data-go="s-citas"><i>G</i><span>Cada cita, en su minuto</span></a><a href="#" data-go="s-cli1"><i>H</i><span>Cliente 1 · Taxista veterano</span></a><a href="#" data-go="s-cli2"><i>I</i><span>Cliente 2 · Conductor colaborador</span></a><a href="#" data-go="s-links"><i>J</i><span>Enlaces</span></a><a href="#" data-go="s-team"><i>K</i><span>El equipo</span></a></div></div>
+  </section>
+
+
   <!-- ANEXO · OBJETIVOS SPRINT 3 -->
   <section class="scene" id="s-obj3" data-bg="#F3F1EC">
     <div class="glow"></div><div class="head-fixed"><p class="eyebrow">Anexo</p><h1>Objetivos del Sprint 3</h1></div>
@@ -884,6 +892,7 @@ const SCENES=[
   {id:'s-next', steps:4, brand:true, apply:applyNext},
   {id:'s-close', steps:1, brand:false, apply:null},
   {id:'s-annex', steps:1, brand:true, apply:null},
+  {id:'s-aindex', steps:1, brand:true, apply:null},
   {id:'s-obj3', steps:1, brand:true, apply:null},
   {id:'s-smart', steps:1, brand:true, apply:()=>applySmart(6)},
   {id:'s-bloq', steps:1, brand:true, apply:null},
